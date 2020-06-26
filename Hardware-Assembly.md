@@ -45,7 +45,7 @@ Here's another table containing all the resistor and capacitor values for the re
 
 Here is a picture of a finished board so you have it for reference:
 
-[](/docs/images/finished-pcb.jpg)
+[](https://raw.githubusercontent.com/David00/rpi-power-monitor/master/docs/finished-pcb.jpg)
 
 
 Here are some general tips:
@@ -58,11 +58,11 @@ Here are some general tips:
 ### !! Watch out for bridges !!
 Here's an example of a bridge that happened when I soldered the op-amp. They can be fixed by simply dragging your iron's tip to *pull* the solder away.
 
-[](/docs/images/bridge.jpg)
+[](https://raw.githubusercontent.com/David00/rpi-power-monitor/master/docs/bridge.jpg)
 
 Setting a camera up like this (or using wearable magnifying glasses) will really help you out in this stage. The op-amp chip is tiny!
 
-[](/docs/images/camera-setup.jpg)
+[](https://raw.githubusercontent.com/David00/rpi-power-monitor/master/docs/camera-setup.jpg)
 
 When finished, give your PCB a nice scrub with flux cleaner/remover and an old toothbrush, with a final flux remover rinse. I used WD-40 brand Electrical Contact Cleaner Spray.  Do one final check for bridges between pins and pads.
 
