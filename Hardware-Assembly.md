@@ -1,10 +1,3 @@
-## On this page...
-
-* ### Before you begin...
-* ### Assembling the PCB
-* ### Assembling the current transformer cat5e cable
-
----
 ## Before You Begin...
 
 I put together the following chart for you to fill out as you plan and assemble your power monitor. This will help prevent making any errors with resistor values and CT mappings.
