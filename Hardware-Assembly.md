@@ -18,7 +18,7 @@ I put together the following chart for you to fill out as you plan and assemble 
 | 3.5mm jack (pcb label CT4) | 6 | | | R8 |
 | 3.5mm jack (pcb label CT5) | 7 | | | R9 |
  
-Make sure you have double checked your burden resistor values as the value has a direct connection to the accuracy and safety of the project. I covered burden resistors in more detail in the previous section, [Hardware 1](./wiki/Hardware-1.-Acquiring-the-Components#a-note-on-current-transformers), which includes the resistor values for the two types of current transformers I used, along with a link to a page explaining how to manually calculate the value. 
+Make sure you have double checked your burden resistor values as the value has a direct connection to the accuracy and safety of the project. I covered burden resistors in more detail in the previous section, [Hardware 1](https://github.com/david00/rpi-power-monitor/wiki/Hardware-1.-Acquiring-the-Components#a-note-on-current-transformers), which includes the resistor values for the two types of current transformers I used, along with a link to a page explaining how to manually calculate the value. 
 
 Here's another table containing all the resistor and capacitor values for the remaining positions on the PCB. These values are fixed.
 
