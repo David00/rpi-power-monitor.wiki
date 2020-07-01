@@ -57,6 +57,10 @@ Setting a camera up like this (or using wearable magnifying glasses) will really
 
 ![](https://raw.githubusercontent.com/David00/rpi-power-monitor/master/docs/camera-setup.jpg)
 
+The notches on the 16-pin socket and MCP should point in towards the center of the board!
+
+![](https://raw.githubusercontent.com/David00/rpi-power-monitor/master/docs/mcp-notch-alignment.jpg)
+
 When finished, give your PCB a nice scrub with flux cleaner/remover and an old toothbrush, with a final flux remover rinse. I used WD-40 brand Electrical Contact Cleaner Spray.  Do one final check for bridges between pins and pads.
 
 Let it dry for about 10 minutes, then slide it onto the Raspberry Pi's header. You can install the standoffs during this step now or wait to do it until later.
