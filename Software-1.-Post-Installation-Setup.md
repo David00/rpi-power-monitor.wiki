@@ -2,7 +2,7 @@ Before continuing on this page, make sure you have the following:
 * All the hardware components, including a fully assembled custom PCB, at least 1 current transformer, and a [high power resistive load](https://github.com/David00/rpi-power-monitor/wiki/Hardware-Requirements#purely-resistive-load).
 * The software installed according to the instructions in the [README](https://github.com/David00/rpi-power-monitor#installation)
 
-This section will walk you through running the software for the first time and introduce the different run modes that will be used during the setup process.
+This section will walk you through running the software for the first time and introduce the different run modes that will be used during the calibration process.  The [Calibration & Phase Correction](https://github.com/David00/rpi-power-monitor/wiki/calibration-phase-correction) section will provide more of a step by step style instructions for actually applying the information below.
 
 ---
 
@@ -64,9 +64,5 @@ To view the reports from `debug` or `phase` mode, visit http://YOUR_PI_IP_ADDRES
 
 Here's how your Raspberry Pi webpage should look:
 
-![](https://raw.githubusercontent.com/David00/rpi-power-monitor/master/docs/webdir-sample.PNG)
-
-And here is an example of a working plot captured in `debug` mode:
-
-![](https://raw.githubusercontent.com/David00/rpi-power-monitor/master/docs/debug-mode-sample-data.png)
+![](https://raw.githubusercontent.com/David00/rpi-power-monitor/master/docs/webdir-sample.png)
 
