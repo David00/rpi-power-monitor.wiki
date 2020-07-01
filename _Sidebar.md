@@ -14,6 +14,8 @@
 
 [Software 2. Running as a Service](https://github.com/David00/rpi-power-monitor/wiki/Software-2.-Running-as-a-Service)
 
+[Software 3. Building your Dashboard](https://github.com/David00/rpi-power-monitor/wiki/Software-3.-Building-your-Dashboard)
+
 
 [Calibration & Phase Correction](calibration-phase-correction)
 
