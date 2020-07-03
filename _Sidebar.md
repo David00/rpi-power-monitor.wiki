@@ -17,7 +17,7 @@
 [Software 3. Building your Dashboard](https://github.com/David00/rpi-power-monitor/wiki/Software-3.-Building-your-Dashboard)
 
 
-[Calibration & Phase Correction](Phase-Correction-Theory)
+[Phase Correction: Theory](Phase-Correction-Theory)
 
 ***
 
