@@ -9,12 +9,12 @@ Consider the following diagrams of resistive, inductive, and capacitive loads:
 
 ![](https://raw.githubusercontent.com/David00/rpi-power-monitor/master/docs/power-factor.png)
 
-These hypothetical plots show how the voltage and current wave-forms of the three different types of loads relate to each other. You can see that for a resistive load, the voltage and current waves line up on top of each perfectly. Their _amplitude_ may not match, but their peaks, troughs, and zeroes do.  These waves are said to be _in phase_ with each other. In the inductive and capacitive loads, there is some difference between the voltage and current wave forms. This difference means that these two loads are out of phase. The amount that the current and voltage wave forms are out of phase is called Phi (Φ), and it's measured in degrees. Since power is equal to Voltage x Current, any difference in phase **when there isn't supposed to be one** will introduce a measurement error in the calculations.
+These hypothetical plots show how the voltage and current wave-forms of the three different types of loads relate to each other. You can see that for a resistive load, the voltage and current waves line up on top of each other perfectly. Their _amplitude_ may not match, but their peaks, troughs, and zeroes do.  These waves are said to be _in phase_ with each other. In the inductive and capacitive loads, there is some difference between the voltage and current wave forms. This difference means that these two loads are out of phase. The amount that the current and voltage wave forms are out of phase is called Phi (Φ), and it's measured in degrees. Since power is equal to Voltage x Current, any difference in phase **when there isn't supposed to be one** will introduce a measurement error in the calculations. **Remember: a resistive load has a power factor equal to 1.0.**
 
 Consider the instantaneous power at any given moment in time. Instantaneous power is the instantaneous current * the instantaneous voltage, as shown below:
 ![](https://raw.githubusercontent.com/David00/rpi-power-monitor/master/docs/power-factor-annotated.png)
 
-If our _measured_ current wave is slightly out of phase when compared to the voltage wave, our power calculation will not be accurate. Please note that I am talking specifically about **resistive** loads and not capacitive or inductive loads. Capacitive and Inductive loads will always have a phase difference between the voltage and current waves. However, with our purely resistive load, we can assume that the voltage and current wave form are supposed to be in phase with each other. 
+If our _measured_ current wave is slightly out of phase when compared to the voltage wave, our power calculation will not be accurate. Please note that I am talking specifically about **resistive** loads and not capacitive or inductive loads. Capacitive and Inductive loads will always have a phase difference between the voltage and current waves. However, with our purely resistive load, we can assume that the voltage and current wave form are in fact in phase with each other. 
 
 ### Where Does Phase Error Come From?
 
@@ -34,10 +34,23 @@ Sending these instructions takes TIME. A very, very, very small amount of time, 
 
 It follows that our largest phase error will come from the measurement that takes the longest amount of time between current and voltage readings. We can reduce the error as much as possible by simply reducing the amount of time between current and voltage readings - not by speeding the processor up, but by changing the order in which current and voltage are sampled. Instead of reading the voltage first, then all the current sensors, I sample the voltage wave in the middle of all the current samples. [Here (lines 75 through 82) is the part of the code that specifies the order in which samples are read.](https://github.com/David00/rpi-power-monitor/blob/master/power-monitor.py#L75)
 
-From the code above, you can see that the order of sampling is ct0, ct4, ct1, VOLTAGE, ct2, ct3, ct5.  Therefore, ct0 and ct5 will have the largest amount of phase error since they are the furthest away _in time_ from the voltage sample, whereas ct1 and ct2 will have the smallest amount of phase error).
+From the code linked above, you can see that the order of sampling is ct0, ct4, ct1, VOLTAGE, ct2, ct3, ct5.  Therefore, ct0 and ct5 will have the largest amount of phase error since they are the furthest away _in time_ from the voltage sample, whereas ct1 and ct2 will have the smallest amount of phase error).
 
 Here is exactly what it looks like using real data from my board. First, CT5, with the largest phase error:
 ![](https://raw.githubusercontent.com/David00/rpi-power-monitor/master/docs/CT5-phase-error.png)
 
 And here is CT2 with the smallest phase error:
 ![](https://raw.githubusercontent.com/David00/rpi-power-monitor/master/docs/CT2-phase-error.png)
+
+See how much closer the CT2 wave is to the voltage wave when compared to the CT5 wave in the first chart?
+
+### How Do We Correct Phase Error?
+
+For each individual set of CT data, the voltage wave needs to be shifted by a fixed amount. In the first chart showing the real data from CT5, it appears that the voltage wave needs to be shifted to the left to put it in phase with the voltage wave.  Similarly, looking at the plot for CT2, it also needs to be shifted to the left, but not as much.  This means that we have to shift the single voltage wave differently for each CT data set. We can't actually shift the wave left or right, but we CAN change the amplitude at each specific point which will have the same effect as shifting the wave left or right.
+Also, we can't adjust the current wave because devices with inductors and capacitors use current in odd, unpredictable ways. The only consistently steady wave is the voltage wave, so this is what we can reliably adjust to correct for phase errors.
+
+> Note: The discussion so far has been only on the phase error introduced from the time delay between samples. The transformers themselves actually have their own native phase error and ratio error. We don't need to be concerned with either of these errors in this project.
+
+This means that while one voltage sample wave is taken, 6 copies are made from the source wave, then each one is adjusted in a unique way to correct for the phase error. The unique voltage wave is then paired with the corresponding CT wave for the power calculations.
+
+See the next page for the phase correction procedure.
