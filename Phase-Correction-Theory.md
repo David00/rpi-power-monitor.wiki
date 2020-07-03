@@ -2,7 +2,9 @@
 
 Oh great, it's theory time! If the title hasn't scared you away, you might actually find this section quite helpful! Towards the end of the [Hardware 1 page](https://github.com/David00/rpi-power-monitor/wiki/Hardware-1.-Acquiring-the-Components#purely-resistive-load), I said that you'll need a purely resistive load. What the heck is a purely resistive load?
 
-Simply put, it's a device that consumes **all** of the energy that goes to it. It has **no motors** and **no capacitors**. Resistors dissipate energy in the form of heat, so a purely resistive load is one that puts out heat. But wait! Not all devices that put out heat are purely resistive. Electric heaters often have motors (fans), and other devices that get hot might have some sort of digital temperature selection. Your best bet for this project is going to be a device that puts out a lot of heat and does so very, very steadily. I highly recommend you acquire a halogen work lamp. The higher power consumption it has, the better. I personally used [this one](https://www.homedepot.com/p/HDX-600-Watt-Halogen-Portable-Work-Light-H600P/307697514) from Home Depot.
+Simply put, it's a device that consumes **all** of the energy that goes to it. It has **no motors** and **no capacitors**. Resistors dissipate energy in the form of heat, so a purely resistive load is one that puts out heat. But wait! Not all devices that put out heat are purely resistive. Electric heaters often have motors (fans), and other devices that get hot might have some sort of digital temperature selection. 
+
+When it comes time to correct for phase error (on the next page), you'll need to have a device that puts out a lot of heat and does so very, very steadily. I highly recommend you acquire a halogen work lamp. The higher power consumption it has, the better. I personally used [this one](https://www.homedepot.com/p/HDX-600-Watt-Halogen-Portable-Work-Light-H600P/307697514) from Home Depot.
 
 ### Phase (Explained)
 Consider the following diagrams of resistive, inductive, and capacitive loads:
