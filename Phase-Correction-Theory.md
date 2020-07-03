@@ -55,4 +55,6 @@ Also, we can't adjust the current wave because devices with inductors and capaci
 
 This means that while one voltage sample wave is taken, 6 copies are made from the source wave, then each one is adjusted in a unique way to correct for the phase error. The unique voltage wave is then paired with the corresponding CT wave for the power calculations.
 
+Using the 6 corrected voltage waves, we can then calculate the power factor for each set of measurements per CT.  Since you will have measured a purely resistive load, the power factor is supposed to be 1.0. If the software calculates something other than 1.0, then we can adjust the phase correction variable for each CT to help bring the P.F. closer and closer to 1.0.
+
 See the next page for the phase correction procedure.
