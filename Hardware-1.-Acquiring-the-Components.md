@@ -78,4 +78,4 @@ I recommend purchasing a simple halogen work light from your nearest hardware/ho
 
 Later on in the process, prior to installing the Pi power monitor in your electrical panel, we'll be fine-tuning and calibrating the Pi to improve the accuracy. The Pi needs to be calibrated because the individual components on the custom PCB and the current transformers all have unique variances. 
 
-We need a purely resistive load for one **major** reason: the current and AC voltage wave forms from such a load are in phase with each other.  This means that the power-factor from such a load should be exactly 1.  Don't worry if you don't understand what this means yet. There will be more on this subject in the Calibration section of the Wiki.
+We need a purely resistive load for one **major** reason: the current and AC voltage wave forms from such a load are in phase with each other.  This means that the power-factor from such a load should be exactly 1.  Don't worry if you don't understand what this means yet. There will be more on this subject in the [Phase Correction](https://github.com/David00/rpi-power-monitor/wiki/Phase-Correction-Theory) section of the Wiki.
