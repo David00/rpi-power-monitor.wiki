@@ -25,7 +25,7 @@ Here's another table containing all the resistor and capacitor values for the re
 | C1        | 10 nF  | Plastic Film |
 | C2        | 10 nF  | Plastic Film |
 | C3        | 10 nF  | Plastic Film |
-| C4        | 10 nF  | Electrolytic |
+| C4        | 100 nF  | Electrolytic |
 | C5        | 1 µF   | Electrolytic |
 | C6        | 220 µF | Electrolytic |
 | C7        | 100 nF | Plastic Film |
