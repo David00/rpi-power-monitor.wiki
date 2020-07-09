@@ -71,4 +71,33 @@ Feel free to continue on to the next page to test your PCB out! Or, continue rea
 
 ## Assembling the current transformer cat5e cable
 
-TBD...
+The PCB has 6 inputs dedicated to current transformers:
+
+* 2 via the 3.5mm jacks
+* 4 via the RJ-45 jack
+
+If you need to extend your CTs, or use more than 2 inputs, you'll likely end up using the RJ-45 jack and cat5e cable. If you want to extend your 3.5mm cables, the OpenEnergyMonitor project has discussed that [here](https://learn.openenergymonitor.org/electricity-monitoring/ct-sensors/extending-ct-cable).
+
+There are 8 wires in a cat5e cable, split up into colored pairs. Each CT will take a single pair of like-colored wires. One end of your cat5e cable will be terminated with a RJ-45, according to the TIA-568B standard (see pics below). On the other end, you'll attach your CTs to the pairs of colored wires that you intend to use.
+
+Here is a diagram of the TIA-568B termination standard:
+
+![TIA568-B](https://raw.githubusercontent.com/David00/rpi-power-monitor/master/docs/TIA-568B.png)
+
+> Take note that the green pair is 'separated' by the blue pair!
+
+Following this standard, here is how the colors pair up to the input channel numbers:
+
+| Cat5e Pair Color  | Channel # |
+|--------|-----------|
+| Orange | Ch. 0     |
+| Green  | Ch. 1     |
+| Blue   | Ch. 2     |
+| Brown  | Ch. 3     |
+
+If you aren't using all four inputs, it doesn't matter which color you choose. Also, it does not matter which CT lead you connect to which wire in a single cat5e pair.  The polarity can be reversed by simply changing the direction that the CT is installed around the conductor.  I highly recommend labeling your CTs according to their channel number, though. This will help you later on when we go through the phase correction.
+
+Attach your CTs to the cable any way you like... I personally twisted the cat5e and CT leads together and soldered them, followed by heat shrink tubing to protect the bare wire, followed by some PET braided sleeving to protect the cat5e from abrasions during install.  Here's a picture of my finished cable, as an example:
+
+![](https://raw.githubusercontent.com/David00/rpi-power-monitor/master/docs/Cat5e%20with%20CTs.jpg)
+
