@@ -30,9 +30,11 @@ Here's an example - I've hidden the traces from each of the CT outputs for simpl
 
 ## Modes of Operation
 
-There are three modes that the software can run in:
+There are four modes that the software can run in. Phase, debug, and terminal modes are intended to help you get setup. Regular mode is for use when you are finished calibrating and are ready to install the project in your electrical panel.
+
 * `debug` mode
 * `phase` mode
+* `terminal` mode
 * Regular mode
 
 ---
@@ -40,6 +42,8 @@ There are three modes that the software can run in:
 ### `debug` Mode
 
 <ins>What it does:</ins> takes one set of 2000 samples per input channel, saves the raw data to a file on disk, builds an interactive plot of the raw data, and prepares an HTML file containing the plot for you to inspect.
+
+* Saves data to database: No
 
 
 <ins>How to use it:</ins> Launch `power-monitor.py` using the `debug` keyword followed by a chart title. Example:
@@ -50,17 +54,72 @@ There are three modes that the software can run in:
 
 ### `phase` Mode
 
-<ins>What it does:</ins> reads the previously stored sample data and performs the phase correction on the sampled data, then builds a plot containing the raw sampled data, and the phase corrected data.
+<ins>What it does:</ins> Launches the interactive phase correction process.
 
-<ins>How to use it:</ins> Launch `power-monitor.py` using the `phase` keyword followed by a chart title. Example:
+* Saves data to database: No
 
-    python3 power-monitor.py phase "phase calibration example"
+<ins>How to use it:</ins> Launch `power-monitor.py` using the `phase` keyword. Example:
+
+    $ python3 power-monitor.py phase
+
+```
+Which CT number are you calibrating? Enter the number of the CT label [0 - 5], NOT the input channel that the CT is using: 0
+
+#------------------------------------------------------------------------------#
+# IMPORTANT: Make sure that current transformer ct0 is installed over          #
+#            a purely resistive load and that the load is turned on            #
+#            before continuing with the calibration!                           #
+#------------------------------------------------------------------------------#
+
+Continue? [y/yes/n/no]: y
+```
+
+
+
 
 --- 
 
+### `terminal` Mode
+
+<ins>What it does:</ins> runs the software like normal, but also prints all readings to the terminal window.
+
+* Saves data to database: Yes
+
+<ins>How to use it:</ins> Launch `power-monitor.py` using the `terminal` keyword. Example:
+
+    python3 power-monitor.py terminal
+
+Sample Output: (Note: Only CT1 is installed and reading data in my example below)
+
+```
++---------+--------+----------+-------+-------+--------+-------+
+|         |  CT0   |   CT1    |  CT2  |  CT3  |  CT4   |  CT5  |
++---------+--------+----------+-------+-------+--------+-------+
+|  Watts  | -0.36  | 1807.642 | 0.305 | 0.883 |  -0.2  | 0.734 |
+| Current | 0.121  |  14.765  | 0.113 | 0.221 | 0.115  | 0.111 |
+|   P.F.  | -0.024 |   1.0    | 0.022 | 0.032 | -0.014 | 0.054 |
+| Voltage | 122.18 |          |       |       |        |       |
++---------+--------+----------+-------+-------+--------+-------+
+```
+
+
+---
+
+### Regular Mode
+
+<ins>What it does:</ins> runs the software as it is intended to be ran when setup is complete.
+
+* Saves data to database: Yes
+
+<ins>How to use it:</ins> Launch `power-monitor.py`. Example:
+
+    python3 power-monitor.py
+
+---
+
 ## Viewing Plots
 
-To view the reports from `debug` or `phase` mode, visit http://YOUR_PI_IP_ADDRESS and click on the report title. 
+To view the reports from `debug` mode, visit http://YOUR_PI_IP_ADDRESS and click on the report title. 
 
 Here's how your Raspberry Pi webpage should look:
 
