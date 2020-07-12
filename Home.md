@@ -43,7 +43,7 @@ The table of contents below is in an order meant to be followed from beginning t
 
 Feel free to jump right in to the Getting Started section linked above. The rest of the Introduction is not vitally important.
 
-![Dashboard](https://raw.githubusercontent.com/David00/rpi-power-monitor/master/docs/Energy%20Dashboard.png)
+![Dashboard](https://raw.githubusercontent.com/David00/rpi-power-monitor/images/docs/Energy%20Dashboard.png)
 
 
 ## Background

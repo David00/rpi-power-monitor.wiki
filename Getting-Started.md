@@ -4,7 +4,7 @@ If you're not planning on installing the power monitor in your main panel, this 
 
 My home's electrical system consists of a 200A main panel and a 100A subpanel. Each one of these panels have two 120V input legs from the local utility, so I needed to measure all 4 of these legs individually to accurately measure my home's total consumption.  Additionally, my solar PV system inverter feeds into my main 200A panel through a 2-pole breaker. I can reasonably expect that my PV system inverter distributes the load fairly evenly over each phase of the 2-pole breaker, so I chose to only monitor one. (The software simply doubles the reading from this sensor).  Therefore, I needed 5 total current transformers (CTs) to measure my total consumption and production.  Here is a diagram of my panels and where I placed the CTs:
 
-![Sample Panel](https://raw.githubusercontent.com/David00/rpi-power-monitor/master/docs/Sample%20Electrical%20Panel%20with%20Solar%20PV%20Input.png)
+![Sample Panel](https://raw.githubusercontent.com/David00/rpi-power-monitor/images/docs/Sample%20Electrical%20Panel%20with%20Solar%20PV%20Input.png)
 
 The goal at this step in the process is to identify:
 * Which connections you want to monitor

@@ -24,7 +24,7 @@ This raw data is directly proportionate to the actual current flowing through th
 
 Here's an example - I've hidden the traces from each of the CT outputs for simplicity:
 
-![](https://raw.githubusercontent.com/David00/rpi-power-monitor/master/docs/ac-voltage-output.PNG)
+![](https://raw.githubusercontent.com/David00/rpi-power-monitor/images/docs/ac-voltage-output.PNG)
 
 ---
 
@@ -123,5 +123,5 @@ To view the reports from `debug` mode, visit http://YOUR_PI_IP_ADDRESS and click
 
 Here's how your Raspberry Pi webpage should look:
 
-![](https://raw.githubusercontent.com/David00/rpi-power-monitor/master/docs/webdir-sample.png)
+![](https://raw.githubusercontent.com/David00/rpi-power-monitor/images/docs/webdir-sample.png)
 

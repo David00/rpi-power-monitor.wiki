@@ -60,11 +60,11 @@ Instead, I will explain what is required to use the custom PCB.  The custom PCB 
 
 And here is the previously mentioned TIA-568B cable termination standard:
 
-![](https://raw.githubusercontent.com/David00/rpi-power-monitor/master/docs/TIA-568B.png)
+![](https://raw.githubusercontent.com/David00/rpi-power-monitor/images/docs/TIA-568B.png)
 
 You should document the channel number associated with each CT _somewhere_ to avoid confusing yourself in the next steps. I labeled the actual CT leads.  Here is my finished CT / cat5e extension.
 
-![](https://raw.githubusercontent.com/David00/rpi-power-monitor/master/docs/Cat5e%20with%20CTs.jpg)
+![](https://raw.githubusercontent.com/David00/rpi-power-monitor/images/docs/Cat5e%20with%20CTs.jpg)
 
 ---
 
