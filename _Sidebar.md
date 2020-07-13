@@ -16,7 +16,7 @@
 
 [Software 3. Building your Dashboard](https://github.com/David00/rpi-power-monitor/wiki/Software-3.-Building-your-Dashboard)
 
-[Software 4. Updating the Code](https://github.com/David00/rpi-power-monitor/wiki/Software-3.-Updating)
+[Software 4. Updating the Code](https://github.com/David00/rpi-power-monitor/wiki/Software-3.-Updating-the-Code)
 
 
 [Phase Correction: Theory](Phase-Correction-Theory)
