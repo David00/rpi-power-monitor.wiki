@@ -12,6 +12,8 @@ Lastly, the procedure below outlines the process for a single current transforme
 * Calibrate a specific current transformer for a specific input channel. Don't use a single CT to calibrate every channel... at this level of precision, all CTs are unique!
 
 
+This is a new experimental feature that I deployed in mid July 2020. If you have followed the steps below and experience an issue, please let me know by [opening an issue](https://github.com/David00/rpi-power-monitor/issues/new/choose) or emailing me at github@dalbrecht.tech!
+
 ## Procedure
 
 1. Take your light-duty extension cord and unplug it from the wall so that it is not energized. We are going to be SAFELY modifying it so that we can install the current transformer on it. The current transformer will not give a proper reading when the neutral or ground wires are going through the opening. 
