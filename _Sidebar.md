@@ -8,7 +8,11 @@
 
 [Hardware 1. Acquiring the Components](Hardware-1.-Acquiring-the-Components)
 
-[Hardware 2. Assmembly](Hardware-Assembly)
+[Hardware 2. Assembly](Hardware-Assembly)
+
+[Hardware 3. 120V (USA) vs. 230V](Voltage-Selection)
+
+[Hardware 4. Accuracy Calibration](Calibrating-for-Accuracy)
 
 [Software 1. Post Installation Setup](https://github.com/David00/rpi-power-monitor/wiki/Software-1.-Post-Installation-Setup)
 
