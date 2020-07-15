@@ -22,7 +22,7 @@
 
 [Software 4. Updating the Code](https://github.com/David00/rpi-power-monitor/wiki/Software-4.-Updating-the-Code)
 
-[Software 5. Database Backups](https://github.com/David00/rpi-power-monitor/wiki/Software-4.-Backups)
+[Software 5. Database Backups](https://github.com/David00/rpi-power-monitor/wiki/Software-5.-Backups)
 
 
 [Phase Correction: Theory](Phase-Correction-Theory)
