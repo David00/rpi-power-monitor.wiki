@@ -26,6 +26,8 @@ This is a new experimental feature that I deployed in mid July 2020. If you have
 
     Once you get the wire separated, you should be able to just pull on the wire and continue separating it. You'll want to get enough of the hot wire separated so that you can make a few loops of just the hot wire. Here is my cable:
 
+    #### Current Multiplication Example
+
     ![](https://raw.githubusercontent.com/David00/rpi-power-monitor/images/docs/extension-cable-annotated.jpg)
 
     > The loop on top contains only the hot wire. The loop on bottom contains the ground and neutral wires, which we aren't concerned with at all.
