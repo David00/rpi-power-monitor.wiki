@@ -37,9 +37,12 @@ The table of contents below is in an order meant to be followed from beginning t
 1. [Getting Started](wiki/Getting-Started)
 2. [Acquire the Hardware](https://github.com/David00/rpi-power-monitor/wiki/Hardware-1.-Acquiring-the-Components)
 3. [Install the Software](https://github.com/David00/rpi-power-monitor/blob/master/README.md#installation)
-4. [Assemble the Components](https://github.com/David00/rpi-power-monitor/wiki/Hardware-Assembly)
-5. Customizing the Software
-6. Calibration & Phase Correction
+4. [Assemble the PCB](https://github.com/David00/rpi-power-monitor/wiki/Hardware-Assembly)
+5. [Set your Voltage](https://github.com/David00/rpi-power-monitor/wiki/_Sidebar/Voltage-Tuning)
+6. [Calibrate the Accuracy](https://github.com/David00/rpi-power-monitor/wiki/_Sidebar/Calibrating-for-Accuracy)
+7. [Familiarize yourself with the Operating Modes](https://github.com/David00/rpi-power-monitor/wiki/Software-1.-Post-Installation-Setup)
+8. [Setup Services](https://github.com/David00/rpi-power-monitor/wiki/Software-2.-Running-as-a-Service)
+9. [Build your Dashboard](https://github.com/David00/rpi-power-monitor/wiki/Software-3.-Building-your-Dashboard)
 
 Feel free to jump right in to the Getting Started section linked above. The rest of the Introduction is not vitally important.
 
