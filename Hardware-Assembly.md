@@ -2,14 +2,14 @@
 
 I put together the following chart for you to fill out as you plan and assemble your power monitor. This will help prevent making any errors with resistor values and CT mappings.
 
-| Input Source | ADC Input Channel # | CT Sensor Model # | Burden Resistor Value | PCB Resistor # |
+| Input Source | CT # | CT Sensor Model # | Burden Resistor Value | PCB Resistor # |
 |------------------|---------------------|-------------------|-----------------------|----------------|
 | Cat5e: Orange           | 0                   |                   |                       | R0 |
 | Cat5e: Green            | 1                   |                   |                       | R1 |
 | Cat5e: Blue             | 2                   |                   |                       | R2 |
 | Cat5e: Brown            | 3                   |                   |                       | R3 |
-| 3.5mm jack (pcb label CT4) | 6 | | | R8 |
-| 3.5mm jack (pcb label CT5) | 7 | | | R9 |
+| 3.5mm jack (pcb label CT4) | 4 | | | R8 |
+| 3.5mm jack (pcb label CT5) | 5 | | | R9 |
  
 Make sure you have double checked your burden resistor values as the value has a direct connection to the accuracy and safety of the project. I covered burden resistors in more detail in the previous section, [Hardware 1](https://github.com/david00/rpi-power-monitor/wiki/Hardware-1.-Acquiring-the-Components#a-note-on-current-transformers), which includes the resistor values for the two types of current transformers I used, along with a link to a page explaining how to manually calculate the value. 
 
