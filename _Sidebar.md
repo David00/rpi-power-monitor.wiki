@@ -26,10 +26,11 @@
 
 [Software 5. Database Backups](https://github.com/David00/rpi-power-monitor/wiki/Software-5.-Backups)
 
-
 [Phase Correction: Theory](Phase-Correction-Theory)
 
 [Phase Correction: Procedure](Phase-Correction-Procedure)
+
+[Solar PV Integration](Solar-Integration)
 
 ***
 
