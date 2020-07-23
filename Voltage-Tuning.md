@@ -62,4 +62,8 @@ You'll need a multimeter and a calculator for this process.
             'AC'  : 1.02313,
         }
         
-11. Save and close `config.py`. Restart the program in terminal mode, just like you did in step 7. Compare the voltage output again to your multimeter. It should be fairly close, and small fluctuations are normal. If the software's voltage level is consistently reading higher than your multimeter, try reducing the value for `'AC'` in `config.py` slightly, and slightly increase the value if the software is reporting lower than your multimeter.  Or, you can simply repeat steps 9 & 10.
+11. Save and close `config.py`. Restart the program in terminal mode, just like you did in step 7. Compare the voltage output again to your multimeter. It should be fairly close, and small fluctuations are normal. 
+
+    If the software's voltage level is consistently reading higher than your multimeter, try reducing the value for `'AC'` in `config.py` slightly, and slightly increase the value if the software is reporting lower than your multimeter.  
+
+    Or, you can simply repeat steps 9 & 10.
