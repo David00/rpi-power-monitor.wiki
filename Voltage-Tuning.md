@@ -1,6 +1,6 @@
-To obtain the most accurate readings possible, ALL users, regardless of their local voltage should follow these simple steps.
+To obtain the most accurate readings possible, ALL users, regardless of their local voltage, should follow these simple steps.
 
-This process will work for users in North America on 120V grids, and international users on 230V grids. The process is the same regardless of your locality's voltage.
+This process will work for users in North America on 120V grids and international users on 230V grids. The process is the same regardless of your locality's voltage.
 
 You'll need a multimeter and a calculator for this process.
 
