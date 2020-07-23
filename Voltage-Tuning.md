@@ -66,4 +66,4 @@ You'll need a multimeter and a calculator for this process.
 
     If the software's voltage level is consistently reading higher than your multimeter, try reducing the value for `'AC'` in `config.py` slightly, and slightly increase the value if the software is reporting lower than your multimeter.  
 
-    Or, you can simply repeat steps 9 & 10.
+    Or, you can simply repeat steps 9, 10 & 11.
