@@ -26,76 +26,78 @@ This is a new experimental feature that I deployed in mid July 2020. If you have
 
     Once you get the wire separated, you should be able to just pull on the wire and continue separating it. You'll want to get enough of the hot wire separated so that you can make a few loops of just the hot wire. Here is my cable:
 
-![](https://raw.githubusercontent.com/David00/rpi-power-monitor/images/docs/extension-cable-annotated.jpg)
+    ![](https://raw.githubusercontent.com/David00/rpi-power-monitor/images/docs/extension-cable-annotated.jpg)
 
-> The loop on top contains only the hot wire. The loop on bottom contains the ground and neutral wires, which we aren't concerned with at all.
+    > The loop on top contains only the hot wire. The loop on bottom contains the ground and neutral wires, which we aren't concerned with at all.
 Ensure that you create the loops in such a way that the electricity flows in the same direction while in the loop. This will have the effect of multiplying the reading from the current transformer.
 
 
 2. Install your CT over the hot wire loop. Don't try to force the CT to close - they can break easily. Try to get it over as many loops of the hot wire as you can, but again, don't push it.
 
-![](https://raw.githubusercontent.com/David00/rpi-power-monitor/images/docs/extension-cable-with-ct.jpg)
+    ![](https://raw.githubusercontent.com/David00/rpi-power-monitor/images/docs/extension-cable-with-ct.jpg)
 
 
-3. Plug the CT into the input that you've allocated this specific to. As a reminder, the RJ-45 supports CTs 0-3, and the two 3.5mm jacks are for CT4 and CT5.
+3. Plug the CT into the input that this CT will end up being permanently connected to. (It defeats the purpose to do the phase correction for a CT using input #1, and then later use the same CT on input #5 If a particular CT is phase corrected on input channel 1, then that CT should later be connected to input channel 1 during your final installation). 
+
+    >As a reminder, the RJ-45 supports CTs 0-3, and the two 3.5mm jacks are for CT4 and CT5.
 
 4. Plug in your extension cable to the wall and connect your resistive load to it. 
 
 5. In your Pi's terminal window, from the project directory, start the software in phase mode:
 
-```
-cd ~/rpi-power-monitor    
-python3 power-monitor.py phase
-```
+
+        cd ~/rpi-power-monitor    
+        python3 power-monitor.py phase
+
 
 6. At the prompt, enter the number associated with the CT. Either 0, 1, 2, 3, 4, or 5. 
 
 7. Turn on your resistive test load, and enter `y` or `yes` to begin the automatic calibration:
 
-```
-#------------------------------------------------------------------------------#
-# IMPORTANT: Make sure that current transformer ct0 is installed over          #
-#            a purely resistive load and that the load is turned on            #
-#            before continuing with the calibration!                           #
-#------------------------------------------------------------------------------#
+        
+        #------------------------------------------------------------------------------#
+        # IMPORTANT: Make sure that current transformer ct0 is installed over          #
+        #            a purely resistive load and that the load is turned on            #
+        #            before continuing with the calibration!                           #
+        #------------------------------------------------------------------------------#
 
-Continue? [y/yes/n/no]:
-```
+        Continue? [y/yes/n/no]:
+
 
 8. If you see a message that says `current transformer is installed backwards`, simply unhook it from your wire loop and flip the CT so that the power flows in the opposite direction from the CT's perspective. Press enter when you've flipped the CT around. If your CT was placed correctly the first time around, the calibration will already be running. You'll see output like this:
 
-```
-2020-07-13 10:02:54 : Please wait while I read ct4 and calculate the best PHASECAL value. This can take a few minutes, so please be patient.
-2020-07-13 10:03:45 : Wave 1/3 results:
-2020-07-13 10:03:45 :  Best PF: 0.9998892912129425 using phasecal: 1.1672070833098185
-2020-07-13 10:04:35 : Wave 2/3 results:
-2020-07-13 10:04:35 :  Best PF: 0.9998558973554496 using phasecal: 1.2585538711486512
-2020-07-13 10:05:26 : Wave 3/3 results:
-2020-07-13 10:05:26 :  Best PF: 0.9998556363199735 using phasecal: 1.258576147979076
-2020-07-13 10:05:26 : Please update the value for ct4 in ct_phase_calibration in config.py with the following value: 1.22811237
-2020-07-13 10:05:26 : Please wait... building HTML plot...
-2020-07-13 10:05:33 : file written to ct4-calibration-result.html
-```
 
-The software is trying to determine the proper `phasecal` value to use to get the power factor as close to 1.0 as possible. 
+        2020-07-13 10:02:54 : Please wait while I read ct4 and calculate the best PHASECAL value. This can take a few minutes, so please be patient.
+        2020-07-13 10:03:45 : Wave 1/3 results:
+        2020-07-13 10:03:45 :  Best PF: 0.9998892912129425 using phasecal: 1.1672070833098185
+        2020-07-13 10:04:35 : Wave 2/3 results:
+        2020-07-13 10:04:35 :  Best PF: 0.9998558973554496 using phasecal: 1.2585538711486512
+        2020-07-13 10:05:26 : Wave 3/3 results:
+        2020-07-13 10:05:26 :  Best PF: 0.9998556363199735 using phasecal: 1.258576147979076
+        2020-07-13 10:05:26 : Please update the value for ct4 in ct_phase_correction in config.py with the following value: 1.22811237
+        2020-07-13 10:05:26 : Please wait... building HTML plot...
+        2020-07-13 10:05:33 : file written to ct4-phase-correction-result.html
 
-9. Copy the value from the line `Please update the value for ct4 in ct_phase_calibration in config.py with the following value:` and open up the file `config.py` in a text editor.
 
-10. Find the [`ct_phase_calibration`](https://github.com/David00/rpi-power-monitor/blob/auto-phase-correction-experimental/config.py#L29) variable. Replace the value for the specific CT you just calibrated with the value you copied. Since I was calibrating CT4, I will replace the value next to `ct4`: 
+    The software is trying to determine the proper `phasecal` value to use to get the power factor as close to 1.0 as possible. 
 
-```
-ct_phase_calibration = {
-    'ct0' : 1.069606140,
-    'ct1' : 1.3,
-    'ct2' : 1.475,
-    'ct3' : 1.775,
-    'ct4' : 1.22811237,    # <----- This is the value that the phase configuration process suggested I use for CT4, so I am plugging it in here.
-    'ct5' : 1.220857186171267,
-}
-```
+9. Copy the value from the line `Please update the value for ct4 in ct_phase_correction in config.py with the following value:` and open up the file `config.py` in a text editor.
+
+10. Find the [`ct_phase_correction`](https://github.com/David00/rpi-power-monitor/blob/master/config.py#L31) variable. Replace the value for the specific CT you just calibrated with the value you copied. Since I was calibrating CT4, I will replace the value next to `ct4`: 
+
+        
+        ct_phase_correction = {
+            'ct0' : 1.069606140,
+            'ct1' : 1.3,
+            'ct2' : 1.475,
+            'ct3' : 1.775,
+            'ct4' : 1.22811237,    # <----- This is the value that the phase configuration process suggested I use for CT4, so I am plugging it in here.
+            'ct5' : 1.220857186171267,
+        }
+
 
 11. Save `config.py` and repeat the process for your other current transformers.
 
-Note: You can view the visual results of the calibration in the report that is generated. In the output I pasted above in step 8, you'll see a line that says `file written to ct4-calibration-result.html`. Navigate to your Pi's IP address in a web browser to pull up this report. If you zoom in to a very close part of the wave, you should see that the "Phase corrected voltage wave" trace is closer to the current wave than the "Original voltage wave" is.
+    Note: You can view the visual results of the calibration in the report that is generated. In the output I pasted above in step 8, you'll see a line that says `file written to ct4-phase-correction-result.html`. Navigate to your Pi's IP address in a web browser to pull up this report. If you zoom in to a very close part of the wave, you should see that the "Phase corrected voltage wave" trace is closer to the current wave than the "Original voltage wave" is.
 
 ![](https://raw.githubusercontent.com/David00/rpi-power-monitor/images/docs/phase-corrected-waveform.png)
