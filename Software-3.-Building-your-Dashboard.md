@@ -1,3 +1,5 @@
+#### Note: These steps will quickly build you the exact same dashboard that you've probably seen in the [screenshot on the Wiki homepage](https://raw.githubusercontent.com/David00/rpi-power-monitor/images/docs/Energy%20Dashboard.png). This dashboard makes assumptions about the role of each current transformer in your deployment, and is only provided as a template for you to modify to work with your environment.
+
 At this point, you should have already installed the Docker image for Grafana and InfluxDB.  Grafana is the dashboard/display software, and InfluxDB is the time-series database where the data actually lives.  Check their statuses to make sure they are running by issuing the `docker ps` command:
 
 ```
@@ -28,3 +30,8 @@ You can see above in the STATUS column that both of my docker containers are up.
 7. On the left hand side of the dashboard, hover over the + sign and select `Import`.  In the `Import via panel json` box, paste the entire contents of [this file](https://raw.githubusercontent.com/David00/rpi-power-monitor/master/docs/dashboard.json).
 
 8. Click `Load`, then `Import`. You should now see the dashboard!
+
+### Important Notes
+
+Each data figure on the page, whether it's a graph, or a number, is setup for my unique panel installation. 
+To be continued (7/23/2020)....
