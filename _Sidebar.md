@@ -12,7 +12,7 @@
 
 [Hardware 2.5 CT Assignment](CT-Assignment)
 
-[Hardware 3. 120V (USA) vs. 230V](Voltage-Selection)
+[Hardware 3. Voltage Tuning: 120V vs. 230V](Voltage-Tuning)
 
 [Hardware 4. Accuracy Calibration](Calibrating-for-Accuracy)
 
