@@ -1,1 +1,1 @@
-Coming soon (7/23/2020)
+The project already supports solar PV monitoring and net power utilization when also monitoring your grid mains, so this page will be composed soon. (7/24/2020)
