@@ -1,8 +1,8 @@
 ## Overview
 
-Hopefully you've acquired the last 4 components in the [list of component needs](../Hardware-1.-Acquiring-the-Components)... An A/C clamp meter, a high power **resistive** load, and a light duty extension cord that you're willing to "destroy".
+Hopefully you've acquired the last 4 components in the [list of component needs](https://github.com/David00/rpi-power-monitor/wiki/Hardware-1.-Acquiring-the-Components)... An A/C clamp meter, a high power **resistive** load, and a light duty extension cord that you're willing to "destroy".
 
-Also, having read through the previous section on [phase correction theory](../Phase-Correction-Theory) will help you understand what's going on.
+Also, having read through the previous section on [phase correction theory](https://github.com/David00/rpi-power-monitor/wiki/Phase-Correction-Theory) will help you understand what's going on.
 
 > You must have a purely resistive load for this procedure. A power-hungry device that isn't purely resistive does not have the characteristics needed for this method of calibration.
 
