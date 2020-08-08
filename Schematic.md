@@ -1,4 +1,4 @@
-Here is the electrical schematic. [Right-click, select "Save Link As" here to download the electrical schematic](https://raw.githubusercontent.com/David00/rpi-power-monitor/master/docs/Schematic_v1.1.json) (EasyEDA JSON format).
+Here is the electrical schematic. [Right-click, select "Save Link As" here to download the electrical schematic](https://raw.githubusercontent.com/David00/rpi-power-monitor/master/docs/Schematic_v1.1.1.json) (EasyEDA JSON format).
 
 ![Schematic](https://raw.githubusercontent.com/David00/rpi-power-monitor/master/docs/Schematic-v1.1.1.png)
 
