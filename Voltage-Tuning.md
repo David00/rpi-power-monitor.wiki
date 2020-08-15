@@ -14,7 +14,7 @@ You'll need a multimeter and a calculator for this process.
 
 2. Plug your 9V AC transformer in and use your multimeter to measure its output. 
 
-    > If you're not sure how, put one of your probes into the cylindrical plug, and put the other probe on the metal part of the exterior of the cylindrical plug. The goal is to touch the positive "stinger" inside of the plug with one probe and the ground with the other.
+    > If you're not sure how, set your multimeter to "AC Voltage" mode, put one of your probes into the cylindrical plug, and put the other probe on the metal part of the exterior of the cylindrical plug. The goal is to touch the positive "stinger" inside of the plug with one probe and the ground with the other.
 
 3. Open a Terminal on your Raspberry Pi and edit the file `config.py` in the `rpi-power-monitor` folder:
 
