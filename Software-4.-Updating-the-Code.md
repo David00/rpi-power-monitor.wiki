@@ -14,6 +14,10 @@
 
         git pull
 
-4. Replace the values for `ct_phase_calibration` and `GRID_VOLTAGE` in the new `config.py` file.
+4. Update Python package dependencies:
 
-5. If you've already set the software up as a service, restart the service with `sudo systemctl restart power-monitor`. If you haven't set it up as a service yet, you don't need to do this step.
+        pip3 install -r requirements.txt
+
+5. Replace the values for `ct_phase_calibration` and `GRID_VOLTAGE` in the new `config.py` file.
+
+6. If you've already set the software up as a service, restart the service with `sudo systemctl restart power-monitor`. If you haven't set it up as a service yet, you don't need to do this step.
