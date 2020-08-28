@@ -31,6 +31,7 @@ Here's another table containing all the resistor and capacitor values for the re
 | C7        | 100 nF | Plastic Film |
 | C8        | 10 nF  | Plastic Film |
 | C9        | 10 nF  | Plastic Film |
+| L1        | ----   | Wire Link |
 
 ---
 
