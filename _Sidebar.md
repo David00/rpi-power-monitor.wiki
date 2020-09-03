@@ -2,8 +2,6 @@
 
 [Introduction](Home)
 
-[README](https://github.com/David00/rpi-power-monitor)
-
 [Getting Started](Getting-Started)
 
 [Hardware 1. Acquiring the Components](Hardware-1.-Acquiring-the-Components)
@@ -13,6 +11,8 @@
 [Hardware 3. Voltage Tuning: 120V vs. 230V](Voltage-Tuning)
 
 [Hardware 4. Accuracy Calibration](Calibrating-for-Accuracy)
+
+[Software 0. Initial Installation](https://github.com/David00/rpi-power-monitor)
 
 [Software 1. Post Installation Setup](https://github.com/David00/rpi-power-monitor/wiki/Software-1.-Post-Installation-Setup)
 
