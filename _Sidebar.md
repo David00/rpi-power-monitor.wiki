@@ -12,7 +12,7 @@
 
 [Hardware 4. Accuracy Calibration](Calibrating-for-Accuracy)
 
-[Software 0. Initial Installation](https://github.com/David00/rpi-power-monitor)
+[Software 0. Initial Installation](https://github.com/David00/rpi-power-monitor/blob/master/README.md#installation)
 
 [Software 1. Post Installation Setup](https://github.com/David00/rpi-power-monitor/wiki/Software-1.-Post-Installation-Setup)
 
