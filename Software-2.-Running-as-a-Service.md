@@ -36,8 +36,10 @@ The python program and both Docker images should be setup a service so they can 
 	[Service]
 	Restart=always
 	RestartSec=1
+        StartLimitInterval=120
+        StartLimitBurst=5
 	User=pi
-	ExecStart=/usr/bin/python3.7 /home/pi/rpi-power-monitor/power-monitor.py
+       	ExecStart=/usr/bin/python3.7 /home/pi/rpi-power-monitor/power-monitor.py
 
 	[Install]
 	WantedBy=multi-user.target
