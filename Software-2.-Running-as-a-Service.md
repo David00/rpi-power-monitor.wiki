@@ -46,11 +46,11 @@ The python program and both Docker images should be setup a service so they can 
 	```
 
 
-3. Enable the services with:
+3. Enable the service with:
 
     `systemctl enable power-monitor`
 
-4. Run `systemctl daemon-reload` to update systemd with the new services.
+4. Run `systemctl daemon-reload` to update systemd with the new service.
 
 5. Reboot the system with:
 
