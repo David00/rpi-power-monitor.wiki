@@ -5,23 +5,23 @@ The following instructions should be used **after** you've finished calibrating 
 The python program and both Docker images should be setup a service so they can run automatically at boot and recover automatically from any potential errors. Follow the steps below to set this up on your Raspberry Pi using systemd.
 
 
-1. Create three `.service` files in `/etc/systemd/system/`: 
+1. Create a `.service` file in `/etc/systemd/system/`: 
     
     ```
     sudo su
     cd /etc/systemd/system
-    touch power-monitor.service influx.service grafana.service
+    touch power-monitor.service
     ```
 
-2. Edit each file to contain the following contents. Simply use nano <filename> to edit the file, like so:
+2. Simply use nano <filename> to edit the file, like so:
 
     `nano power-monitor.service`
 
-    Copy and paste the contents for each file below. To save a file with nano, press Ctrl-o, then Enter, then Ctrl-x. Repeat this for each of the three files outlined below.
+    Copy and paste the contents for the file below. To save a file with nano, press Ctrl-o, then Enter, then Ctrl-x.
 
 
 
-    > NOTE: If your username is not `pi`, you'll need to replace the `User=` and the `ExecStart=` directory in each of the three files.
+    > NOTE: If your username is not `pi`, you'll need to replace the `User=` and the `ExecStart=` directory in the contents of this file.
 
 
 
@@ -46,47 +46,9 @@ The python program and both Docker images should be setup a service so they can 
 	```
 
 
-    **influx.service** contents:
-
-
-	```
-	[Unit]
-	Description=Influx container
-	Requires=docker.service
-	After=docker.service
-
-	[Service]
-	User=pi
-	Restart=always
-	ExecStart=/usr/bin/docker start influx
-	Type=simple
-
-	[Install]
-	WantedBy=power-monitor.service
-	```
-
-
-    **grafana.service** contents:
-
-	```
-	[Unit]
-	Description=Grafana container
-	Requires=docker.service
-	After=docker.service
-
-	[Service]
-	User=pi
-	Restart=always
-	ExecStart=/usr/bin/docker start grafana
-	Type=simple
-
-	[Install]
-	WantedBy=power-monitor.service
-	```
-
 3. Enable the services with:
 
-    `systemctl enable power-monitor influx grafana`
+    `systemctl enable power-monitor`
 
 4. Run `systemctl daemon-reload` to update systemd with the new services.
 
@@ -94,11 +56,8 @@ The python program and both Docker images should be setup a service so they can 
 
     `reboot 0`
 
-The entire application suite should start automatically now on boot.  When the Pi comes back up, check the status of each application with the following commands:
+The entire application suite should start automatically now on boot.  When the Pi comes back up, check the status of the power monitor software with the following command:
 
-
-    sudo systemctl status influx
-    sudo systemctl status grafana
     sudo systemctl status power-monitor
 
 You can also confirm that the docker containers are running by issuing the `docker ps` command. Example:
@@ -115,8 +74,8 @@ CONTAINER ID        IMAGE               COMMAND                  CREATED        
 
 ### Troubleshooting systemd
 
-You can view the logs from each of the three services by issuing the following command, where `UNIT_NAME` is the name of the service (either `power-monitor`, `influx`, or `grafana`)
+You can view the logs from the power-monitor software by using `journalctl`. Issue the following command:
 
-`sudo journalctl -b -n 100 -u UNIT_NAME`
+`sudo journalctl -b -n 100 -u power-monitor`
 
 > NOTE: The -b flag shows the logs for the current boot.  The -n 100 flag shows the last 100 lines of the log file. You can remove or adjust either of these flags to change the timeframe of the output you want to see.
