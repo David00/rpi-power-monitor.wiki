@@ -9,7 +9,7 @@ Otherwise, grab the [gerber fabrication file](https://github.com/David00/rpi-pow
 
 The remaining components are listed below, which you should be able to source easily online:
 
-* Raspberry Pi 3B+ with power supply and at least a 32GB microSD card.
+* Raspberry Pi 4B (2GB) with power supply and at least a 32GB microSD card.
 * One Microchip Analog to Digital Converter [MCP3008](https://www.digikey.com/product-detail/en/microchip-technology/MCP3008-I-P/MCP3008-I-P-ND/319422) 
 * Up to 6 current transformers
 * Bulk UTP cat5e cable to extend the CT leads to your Raspberry Pi (and one RJ45 connector to terminate the cat5e cable).
