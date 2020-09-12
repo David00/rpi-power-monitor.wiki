@@ -29,7 +29,7 @@ In the [previous step](../Getting-Started), you should have identified the speci
 * For my 100A subpanel: YHDC SCT-013-000 (which has a 13mm opening). 
 * For my 200A main panel: PZCT-02 (which has a 16mm opening)
 
-> IMPORTANT: The current transformer MUST be of the "current output" type. The two CTs listed above are suitable, but if you seek out a different CT, ensure that it outputs a _current_ and not a _voltage_.  Refer to the datasheet of the CT sensor you choose (if it differs from the 2 options I've listed above) to make sure it puts out a current.
+> IMPORTANT: The current transformer should be of the "current output" type. The two CTs listed above are suitable, but if you seek out a different CT, ensure that it outputs a _current_ and not a _voltage_.  Refer to the datasheet of the CT sensor you choose (if it differs from the 2 options I've listed above) to make sure it puts out a current.
 
 The value of the resistors used on the board depends on the current transformer that is providing the input data. If you purchase different CTs other than those listed above, you must recalculate the burden resistor value according to the theory [here](https://learn.openenergymonitor.org/electricity-monitoring/ct-sensors/interface-with-arduino#calculating-a-suitable-burden-resistor-size). Note: the reference voltage used in the burden resistor calculation is 3.3V, not 5V.  Always round the calculated burden resistance value **down** to the nearest integer to prevent an overvoltage event on the ADC input.
 
