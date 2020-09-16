@@ -30,8 +30,8 @@ The python program and both Docker images should be setup a service so they can 
 	```
 	[Unit]
 	Description=Raspberry Pi Power Monitor
-	After=influx.service
-	Requires=influx.service                                                                                                                         
+	After=docker.service
+	Requires=docker.service
 
 	[Service]
 	Restart=always
