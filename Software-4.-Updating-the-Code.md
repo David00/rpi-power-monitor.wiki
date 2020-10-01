@@ -10,14 +10,21 @@
     
         cp config.py config.py.backup
 
-3. Update the code from Git and merge the changes into your local folder:
+
+3. Stash any changes that you've made to the files in this folder with:
+
+
+        git stash
+
+4. Update the code from Git and merge the changes into your local folder:
 
         git pull
 
-4. Update Python package dependencies:
+
+5. Update Python package dependencies:
 
         pip3 install -r requirements.txt
 
-5. Replace the values for `ct_phase_calibration` and `GRID_VOLTAGE` in the new `config.py` file.
+6. Replace the values for `ct_phase_calibration` and `GRID_VOLTAGE` in the new `config.py` file.
 
-6. If you've already set the software up as a service, restart the service with `sudo systemctl restart power-monitor`. If you haven't set it up as a service yet, you don't need to do this step.
+7. If you've already set the software up as a service, restart the service with `sudo systemctl restart power-monitor`. If you haven't set it up as a service yet, you don't need to do this step.
