@@ -24,6 +24,8 @@ _^ Exception:  If your monitoring implementation has any source of production an
 
 The most likely reason is that you have the CT installed over a _cable_ that has multiple conductors inside. The CT only works when installed over a single conductor. In a standard 120V US electrical system, this would be the black or red "hot" wire.
 
+Power strips and extension cables usually have 3 conductors inside them. To directly measure an extension cable/power strip, you'll need to place the CT over the hot wire only. This may require some cable modification - do so at your own risk, and NEVER work on anything energized!
+
 
 ---
 
