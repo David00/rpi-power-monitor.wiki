@@ -30,6 +30,8 @@
 
 [Solar PV Integration](Solar-Integration)
 
+[FAQ / Troubleshooting](Faq-Troubleshooting
+
 ***
 
 ### Miscellaneous
