@@ -38,7 +38,7 @@ One burden resistor per CT is required. Here are the values used for the sensors
 * The YHDC 100A CT (SCT-013-000) requires a burden resistor of 22Ω.
 * The PZCT-02 100A CT requires a burden resistor of 10Ω.
 
-> The diameter and current capacity of the wires you intend to monitor determine which CT you'll ultimately need. Since both the YHDC and PZCT sensors are suitable for up to 100A, the diameter of your mains will determine which one you should get. If your mains are <= 12mm in diameter (including insulation), go with the YHDC brand. They are a better quality sensor. Also, I would not recommend using a current transformer rated for 100A to measure 15A or 20A circuits. [The ECS1030-L72 30A current transformer](https://www.sparkfun.com/products/11005) looks to be sufficient, but I have not tested it personally.
+> The diameter and current capacity of the wires you intend to monitor determine which CT you'll ultimately need. Since both the YHDC and PZCT sensors are suitable for up to 100A, the diameter of your mains will determine which one you should get. If your mains are <= 12mm in diameter (including insulation), go with the YHDC brand. They are a better quality sensor. Also, I would not recommend using a current transformer rated for 100A to measure 15A or 20A circuits. I have current transformers rated for as low as 20A available in [my shop](https://power-monitor.dalbrecht.tech/product-category/current-transformers/), and they include the proper value burden resistor.
 
 For example, if you plan to use three of the YHDC CTs and two of the PZCT CTs, you will need to use three 22Ω resistors and two 10Ω resistors.
 
