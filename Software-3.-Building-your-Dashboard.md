@@ -1,4 +1,16 @@
-#### Note: These steps will quickly build you the exact same dashboard that you've probably seen in the [screenshot on the Wiki homepage](https://raw.githubusercontent.com/David00/rpi-power-monitor/images/docs/Energy%20Dashboard.png). This dashboard makes assumptions about the role of each current transformer in your deployment, and is only provided as a template for you to modify to work with your environment.
+## Dashboard Options
+
+The following is a list of available dashboards. I have provided the "Home Power" and the "Individual CT Data" dashboards. If you made your own dashboard for this project and you'd like to see it added to the list, send me an email with the JSON content and your InfluxDB/Grafana versions!
+
+You can use any one of these (or all of them, if you'd like!)
+
+* Home Power Dashboard: Ideal for an overview of home power usage and supports solar panel integration. ([Screenshot](https://raw.githubusercontent.com/David00/rpi-power-monitor/images/docs/Energy%20Dashboard.png)) ([JSON Model](https://raw.githubusercontent.com/David00/rpi-power-monitor/master/docs/dashboard.json))
+
+* Individual CT Data: This displays the power and power-factor for individual CTs. Ideal if you are measuring individual circuits. ([Screenshot](https://raw.githubusercontent.com/David00/rpi-power-monitor/660acf2ff5717f9c49e74fa23ebdeae5306b4712/docs/Individual%20CT%20Data%20Dashboard.png)) ([JSON Model](https://raw.githubusercontent.com/David00/rpi-power-monitor/master/docs/Individual%20CT%20%20Voltage%20Dashboard.txt))
+
+To use these dashboards, you need to first check the prerequisites below, and then go through the [Initial Grafana Setup](#initial-grafana-setup) below.  Once you've completed the initial Grafana setup, you can import any of the dashboards above.
+
+## Prerequisites 
 
 At this point, you should have already installed the Docker image for Grafana and InfluxDB.  Grafana is the dashboard/display software, and InfluxDB is the time-series database where the data actually lives.  Check their statuses to make sure they are running by issuing the `docker ps` command:
 
@@ -11,8 +23,9 @@ CONTAINER ID        IMAGE               COMMAND                  CREATED        
 
 You can see above in the STATUS column that both of my docker containers are up.  
 
+---
 
-## Dashboard Setup
+## Initial Grafana Setup
 
 1. Open a web browser from another device on your LAN and navigate to your Raspberry Pi's IP address, port 3000. My Pi's IP is `192.168.10.116` so I will navigate to `http://192.168.10.116:3000`
 
@@ -27,11 +40,14 @@ You can see above in the STATUS column that both of my docker containers are up.
 
 6. Click the `Save & Test` button. You should get a message that says `Datasource is working`.
 
-7. On the left hand side of the dashboard, hover over the + sign and select `Import`.  In the `Import via panel json` box, paste the entire contents of [this file](https://raw.githubusercontent.com/David00/rpi-power-monitor/master/docs/dashboard.json).
+---
 
-8. Click `Load`, then `Import`. You should now see the dashboard!
+## Importing Dashboards
 
-### Important Notes
+1 . Login to Grafana, and navigate to the left hand side of the screen. Hover over the + sign and select `Import`.  In the `Import via panel json` box, paste the entire text contents of one of the [dashboard options from above](#dashboard-options).
 
-Each data figure on the page, whether it's a graph, or a number, is setup for my unique panel installation. 
-To be continued (7/23/2020)....
+2. Click `Load`, then `Import`. You should now see the dashboard!
+
+## Building Your Own
+
+TBD
