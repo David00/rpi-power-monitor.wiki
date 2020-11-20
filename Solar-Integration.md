@@ -18,7 +18,7 @@ In a grid tied system, current can flow in both directions from your mains' pers
 
 * A negative reading on a CT that is monitoring your mains should mean that your are exporting excess power back to the grid.
 
-You need to ensure that all CTs used in this project are reporting POSITIVE readings.  
+You need to ensure that all CTs used in this project are reporting POSITIVE readings without any power production occurring.
 
 The easiest way to do this is to check at night when your solar panels aren't producing any power. If you prefer the CLI, you can start the software in terminal mode and make sure the `Watts` readings are all positive for all the CTs you are using. 
 
