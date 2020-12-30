@@ -32,7 +32,23 @@ You should assign a static IP address to your Pi and issue the following command
 4. Add the default Pi user to the docker group. If you are using a different username, replace Pi with your username:
 
         sudo usermod -aG docker pi
-        
+
+5. Setup log rotation for Docker containers so the logs don't fill the disk. Create a text file at /etc/docker/daemon.json and add the following contents.
+
+        sudo nano /etc/docker/daemon.json`
+
+    File contents:
+
+        {
+        "log-driver": "json-file",
+        "log-opts": {
+            "max-size": "10m",
+            "max-file": "3"
+            }
+        }
+
+    Close your text editor with Ctrl-x, then a "Y" to save the file.
+    
 
 5. Enable the SPI interface on the Pi
 
