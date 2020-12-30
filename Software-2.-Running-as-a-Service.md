@@ -1,7 +1,3 @@
-The following instructions should be used **after** you've finished calibrating your Pi power monitor.
-
----
-
 The python program and both Docker images should be setup a service so they can run automatically at boot and recover automatically from any potential errors. Follow the steps below to set this up on your Raspberry Pi using systemd.
 
 
