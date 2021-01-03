@@ -30,7 +30,7 @@ This project (indirectly) interfaces with high voltage electrical systems and di
 
 ***
 
-## Quick Start / Table of Contents
+## Quick Start / Setup Guide
 
 Please follow the steps in the following order to setup the project. (The sidebar on this page is for reference only and is in no particular order).
 
