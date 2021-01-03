@@ -30,7 +30,7 @@ Unlike the phase correction procedure where you had to use a purely resistive lo
 
 > Note: Calibrating a 100A CT using a small load, such as 5A, is naturally going to induce errors in your measurements at higher loads. Imagine trying to estimate a meter, and then using your estimated meter to mark out a kilometer. The error factor in your meter estimate will be significantly multiplied in your kilometer.
 
-1. Place **one** of your CTs and your AC clamp meter around the same conductor, or group of conductors if you're using the looping trick. If you are using the loop trick, quickly double check that the number of loops in your CT and the AC clamp meter are the same.
+1. Place **one** of your CTs and your AC clamp meter around the same conductor, or group of conductors if you're using the [looping trick](https://github.com/David00/rpi-power-monitor/wiki/Phase-Correction-Procedure#current-multiplication-example). If you are using the loop trick, quickly double check that the number of loops in your CT and the AC clamp meter are the same.
 
     > Note: I do not recommend calibrating multiple CTs at once. The magnetic field from one CT can interfere with the other CT and influence the results.
 
