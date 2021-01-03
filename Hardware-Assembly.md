@@ -66,8 +66,6 @@ When finished, give your PCB a nice scrub with flux cleaner/remover and an old t
 
 Let it dry for about 10 minutes, then slide it onto the Raspberry Pi's header. You can install the standoffs during this step now or wait to do it until later.
 
-Feel free to continue on to the next page to test your PCB out! Or, continue reading below to wire up to four CTs to a cat5e cable.
-
 ---
 
 ## Assembling the current transformer cat5e cable
