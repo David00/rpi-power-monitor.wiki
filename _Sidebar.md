@@ -14,6 +14,8 @@
 
 [3. Accuracy Calibration](Calibrating-for-Accuracy)
 
+[4. Final Installation](Final-Installation)
+
 *** 
 
 ### Software
