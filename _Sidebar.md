@@ -20,7 +20,7 @@
 
 [0. Initial Installation](https://github.com/David00/rpi-power-monitor/wiki/Software-0.-Initial-Installation)
 
-[1. Operating Modes](https://github.com/David00/rpi-power-monitor/wiki/Software-1.-Post-Installation-Setup)
+[1. Operating Modes Overview](https://github.com/David00/rpi-power-monitor/wiki/Software-1.-Post-Installation-Setup)
 
 [2. Running as a Service](https://github.com/David00/rpi-power-monitor/wiki/Software-2.-Running-as-a-Service)
 
