@@ -20,7 +20,7 @@
 
 ### Software
 
-[0. Initial Installation](https://github.com/David00/rpi-power-monitor/wiki/Software-0.-Initial-Installation)
+[0. Initial Installation](https://github.com/David00/rpi-power-monitor/wiki/Software-0.-Installation)
 
 [1. Mode Overview](https://github.com/David00/rpi-power-monitor/wiki/Software-1.-Overview)
 
