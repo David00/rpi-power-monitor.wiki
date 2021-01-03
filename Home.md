@@ -30,19 +30,18 @@ This project (indirectly) interfaces with high voltage electrical systems and di
 
 ***
 
-The table of contents below is in an order meant to be followed from beginning to end.  (Note: Wiki is under construction as of May 2020).
-
 ## Quick Start / Table of Contents
+
+Please follow the steps in the following order to setup the project. (The sidebar on this page is for reference only and is in no particular order).
 
 1. [Getting Started](wiki/Getting-Started)
 2. [Acquire the Hardware](https://github.com/David00/rpi-power-monitor/wiki/Hardware-1.-Acquiring-the-Components)
 3. [Install the Software](https://github.com/David00/rpi-power-monitor/wiki/Software-0.-Initial-Installation)
 4. [Assemble the PCB](https://github.com/David00/rpi-power-monitor/wiki/Hardware-Assembly)
-5. [Set your Voltage](https://github.com/david00/rpi-power-monitor/wiki/Voltage-Tuning)
-6. [Calibrate the Accuracy](https://github.com/david00/rpi-power-monitor/wiki/Calibrating-for-Accuracy)
-7. [Familiarize yourself with the Operating Modes](https://github.com/David00/rpi-power-monitor/wiki/Software-1.-Post-Installation-Setup)
-8. [Setup Services](https://github.com/David00/rpi-power-monitor/wiki/Software-2.-Running-as-a-Service)
-9. [Build your Dashboard](https://github.com/David00/rpi-power-monitor/wiki/Software-3.-Building-your-Dashboard)
+5. [Set voltage and calibrate](https://github.com/David00/rpi-power-monitor/wiki/Calibrating-for-Accuracy)
+7. [Setup Services](https://github.com/David00/rpi-power-monitor/wiki/Software-2.-Running-as-a-Service)
+8. [Build your Dashboard](https://github.com/David00/rpi-power-monitor/wiki/Software-3.-Building-your-Dashboard)
+9. [Install in Pour Panel](https://github.com/David00/rpi-power-monitor/wiki/Final-Installation)
 
 Feel free to jump right in to the Getting Started section linked above. The rest of the Introduction is not vitally important.
 
