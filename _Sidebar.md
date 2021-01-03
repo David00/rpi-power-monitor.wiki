@@ -8,9 +8,7 @@
 
 [Hardware 2. Assembly](Hardware-Assembly)
 
-[Hardware 3. Voltage Tuning: 120V vs. 230V](Voltage-Tuning)
-
-[Hardware 4. Accuracy Calibration](Calibrating-for-Accuracy)
+[Hardware 3. Accuracy Calibration](Calibrating-for-Accuracy)
 
 [Software 0. Initial Installation](https://github.com/David00/rpi-power-monitor/wiki/Software-0.-Initial-Installation)
 
