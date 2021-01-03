@@ -1,5 +1,8 @@
-The python program and both Docker images should be setup a service so they can run automatically at boot and recover automatically from any potential errors. Follow the steps below to set this up on your Raspberry Pi using systemd.
+This page shows how to setup the software as a service so that it will start automatically on boot, and restart itself in case any errors come up.
 
+Ideally, you should do this when you are completely finished with the setup and installation of your power monitor.
+
+## Service File Setup
 
 1. Create a `.service` file in `/etc/systemd/system/`: 
     
@@ -68,6 +71,17 @@ CONTAINER ID        IMAGE               COMMAND                  CREATED        
 
 ---
 
+### Working with services
+
+* Start service: `sudo systemctl start power-monitor`
+
+* Stop service:  `sudo systemctl stop power-monitor`
+
+* View status: `sudo systemctl status power-monitor`
+
+* Restart service: `sudo systemctl restart power-monitor`
+
+
 ### Troubleshooting systemd
 
 You can view the logs from the power-monitor software by using `journalctl`. Issue the following command:
@@ -75,3 +89,5 @@ You can view the logs from the power-monitor software by using `journalctl`. Iss
 `sudo journalctl -b -n 100 -u power-monitor`
 
 > NOTE: The -b flag shows the logs for the current boot.  The -n 100 flag shows the last 100 lines of the log file. You can remove or adjust either of these flags to change the timeframe of the output you want to see.
+
+> You can also "tail" the logs (view them in real time) by adding the -f flag to the command above
