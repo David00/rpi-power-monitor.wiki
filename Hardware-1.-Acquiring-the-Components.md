@@ -24,7 +24,7 @@ The remaining components are listed below, which you should be able to source ea
 
 ### A note on current transformers...
 
-In the [previous step](../Getting-Started), you should have identified the specific cables you want to monitor (and their diameters). For my main electrical panels, I used the following sensors:
+In the [previous step](https://github.com/David00/rpi-power-monitor/wiki/Getting-Started), you should have identified the specific cables you want to monitor (and their diameters). For my main electrical panels, I used the following sensors:
 
 * For my 100A subpanel: YHDC SCT-013-000 (which has a 13mm opening). 
 * For my 200A main panel: PZCT-02 (which has a 16mm opening)
