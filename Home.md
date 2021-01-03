@@ -36,7 +36,7 @@ Please follow the steps in the following order to setup the project. (The sideba
 
 1. [Getting Started](wiki/Getting-Started)
 2. [Acquire the Hardware](https://github.com/David00/rpi-power-monitor/wiki/Hardware-1.-Acquiring-the-Components)
-3. [Install the Software](https://github.com/David00/rpi-power-monitor/wiki/Software-0.-Initial-Installation)
+3. [Install the Software](https://github.com/David00/rpi-power-monitor/wiki/Software-0.-Installation)
 4. [Assemble the PCB](https://github.com/David00/rpi-power-monitor/wiki/Hardware-Assembly)
 5. [Set voltage and calibrate](https://github.com/David00/rpi-power-monitor/wiki/Calibrating-for-Accuracy)
 7. [Setup Services](https://github.com/David00/rpi-power-monitor/wiki/Software-2.-Running-as-a-Service)
