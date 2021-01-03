@@ -1,38 +1,50 @@
-### Quick Start
+### Table of Contents
 
 [Introduction](Home)
 
 [Getting Started](Getting-Started)
 
-[Hardware 1. Acquiring the Components](Hardware-1.-Acquiring-the-Components)
+*** 
 
-[Hardware 2. Assembly](Hardware-Assembly)
+### Hardware
 
-[Hardware 3. Accuracy Calibration](Calibrating-for-Accuracy)
+[1. Acquiring the Components](Hardware-1.-Acquiring-the-Components)
 
-[Software 0. Initial Installation](https://github.com/David00/rpi-power-monitor/wiki/Software-0.-Initial-Installation)
+[2. Assembly](Hardware-Assembly)
 
-[Software 1. Post Installation Setup](https://github.com/David00/rpi-power-monitor/wiki/Software-1.-Post-Installation-Setup)
+[3. Accuracy Calibration](Calibrating-for-Accuracy)
 
-[Software 2. Running as a Service](https://github.com/David00/rpi-power-monitor/wiki/Software-2.-Running-as-a-Service)
+*** 
 
-[Software 3. Building your Dashboard](https://github.com/David00/rpi-power-monitor/wiki/Software-3.-Building-your-Dashboard)
+### Software
 
-[Software 4. Updating the Code](https://github.com/David00/rpi-power-monitor/wiki/Software-4.-Updating-the-Code)
+[0. Initial Installation](https://github.com/David00/rpi-power-monitor/wiki/Software-0.-Initial-Installation)
 
-[Software 5. Database Backups](https://github.com/David00/rpi-power-monitor/wiki/Software-5.-Backups)
+[1. Post Installation Setup](https://github.com/David00/rpi-power-monitor/wiki/Software-1.-Post-Installation-Setup)
 
-[Phase Correction: Theory](Phase-Correction-Theory)
+[2. Running as a Service](https://github.com/David00/rpi-power-monitor/wiki/Software-2.-Running-as-a-Service)
 
-[Phase Correction: Procedure](Phase-Correction-Procedure)
+[3. Building your Dashboard](https://github.com/David00/rpi-power-monitor/wiki/Software-3.-Building-your-Dashboard)
+
+[4. Updating the Code](https://github.com/David00/rpi-power-monitor/wiki/Software-4.-Updating-the-Code)
+
+[5. Database Maintenance](https://github.com/David00/rpi-power-monitor/wiki/Software-5.-Backups)
 
 [Solar PV Integration](Solar-Integration)
+
+
+
+
 
 [FAQ / Troubleshooting](FAQ-&-Troubleshooting)
 
 ***
 
 ### Miscellaneous
+
+[Phase Correction: Theory](Phase-Correction-Theory)
+
+[Phase Correction: Procedure](Phase-Correction-Procedure)
 
 [DIY Kit](Kit-Offering)
 
