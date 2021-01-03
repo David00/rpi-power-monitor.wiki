@@ -120,10 +120,3 @@ You should assign a static IP address to your Pi and issue the following command
 
         cd rpi-power-monitor
         pip3 install -r requirements.txt 
-
-
----
-
-### Next Steps
-
-Continue on to [Software 1. Post Installation Setup](./Software-1.-Post-Installation-Setup) to learn how to start the software for the first time.
