@@ -13,8 +13,11 @@ In summary, the following steps will:
 * Download the source code for this project
 * Install the Python dependencies for the source code
 
-You should assign a static IP address to your Pi and issue the following commands over an SSH connection. There are countless guides on the internet to do this... [here](https://pimylifeup.com/raspberry-pi-static-ip-address/) is one. 
+You should assign a static IP address to your Pi and issue the following commands over an SSH connection. There are countless guides on the internet to do this... 
+* [Static IP Address](https://pimylifeup.com/raspberry-pi-static-ip-address/) 
+* [Enable SSH](https://pimylifeup.com/raspberry-pi-ssh/)
 
+---
 
 1. Update and upgrade your system:
 
