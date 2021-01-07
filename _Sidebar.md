@@ -30,7 +30,7 @@
 
 [4. Updating the Code](https://github.com/David00/rpi-power-monitor/wiki/Software-4.-Updating-the-Code)
 
-[5. Database Maintenance](https://github.com/David00/rpi-power-monitor/wiki/Software-5.-Backups)
+[5. Database](https://github.com/David00/rpi-power-monitor/wiki/Software-5.-All-About-the-Database)
 
 [Solar PV Integration](Solar-Integration)
 
