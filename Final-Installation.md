@@ -7,8 +7,11 @@ This page briefly describes the installation in your main electrical panel which
 
 At this point, you should already have a clear idea of which CTs will be installed on specific conductors to achieve your monitoring goal. As mentioned above in the disclaimer, if you aren't sure how to do this safely, stop here and consult an electrician.
 
-1. Install all of your CTs over your conductors
-2. Connect your CT leads to the Raspberry Pi. 
+1. Connect your CT leads to the Raspberry Pi before clamping them over your conductors. 
+
+    >Note: A very high voltage (potentially dangerous to you!) can build up between the leads of a CT if the CT is clamped onto the conductor before the leads are connected to the PCB.  Many CTs have internal diodes to prevent this hazardous buildup, but the voltage can still exceed the maximum acceptable input voltage for the ADC, so connecting the leads to the Pi first is the safest for both you and the Pi/power monitor PCB.
+
+2. Install all of your CTs over your conductors
 
     * Try to keep the CT wires as far away from the AC wiring as reasonably possible.
     * Try to avoid running the CT wires parallel with AC wiring.
