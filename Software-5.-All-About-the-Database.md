@@ -126,6 +126,8 @@ Once you're in the database, select the `power_monitor` for use with the command
 
 You can now execute any of the example queries listed above.
 
+Exit the database shell by either pressing `Ctrl + d ` or entering the `exit` command.
+
 ---
 
 ### Database Backups
