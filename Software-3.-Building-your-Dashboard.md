@@ -38,7 +38,7 @@ You can see above in the STATUS column that both of my docker containers are up.
 
 5. Scroll down to `InfluxDB Details`. In the Database field, enter `power_monitor`. Username and password are currently not being enforced, so you can leave them blank.
 
-6. Click the `Save & Test` button. You should get a message that says `Datasource is working`.
+6. Click the `Save & Test` button. You should get a message that says `Datasource is working`.  If you get an error that says `database not found: power_monitor`, you most likely haven't started the power monitor software yet. Simply start the program in either regular or [terminal mode](https://github.com/David00/rpi-power-monitor/wiki/Software-1.-Overview#terminal-mode) to initialize the database, then try this step again.
 
 ---
 
