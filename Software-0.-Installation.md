@@ -38,7 +38,7 @@ You should assign a static IP address to your Pi and issue the following command
 
 5. Setup log rotation for Docker containers so the logs don't fill the disk. Create a text file at /etc/docker/daemon.json and add the following contents.
 
-        sudo nano /etc/docker/daemon.json`
+        sudo nano /etc/docker/daemon.json
 
     File contents:
 
