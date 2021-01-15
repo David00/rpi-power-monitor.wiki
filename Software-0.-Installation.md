@@ -58,7 +58,7 @@ You should assign a static IP address to your Pi and issue the following command
         sudo raspi-config
         
     Use the arrow keys and the Enter key to:
-    * Select "5 Interfacing Options"
+    * Select "Interfacing Options"
     * Select "P4 SPI"
     * Enable the SPI interface
     * Press Tab twice to move the selector to Finish
