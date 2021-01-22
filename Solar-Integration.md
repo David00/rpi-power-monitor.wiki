@@ -6,7 +6,7 @@ Have a source of power generation?  Follow these steps to get this project setup
 
 These steps are intended to be followed for grid-tied solar PV systems. If your PV system is not grid tied, there is still some valuable information here, but you'll have to extract the parts that are necessary for your specific implementation. Since grid-tied is arguably one of the most common, I am focusing the project's efforts on it.
 
-Also note: You don't HAVE to follow these steps if you have solar. These steps are only provided so that you can use the [default project dashboard ](https://raw.githubusercontent.com/David00/rpi-power-monitor/images/docs/Energy%20Dashboard.png) that I've supplied along with this project.  The individual CTs readings are stored in the database by default and you can also create your own dashboard in Grafana with your own queries. See the database structure overview section (Link TBD) for more information.
+Also note: You don't HAVE to follow these steps if you have solar. These steps are only provided so that you can use the [default project dashboard ](https://raw.githubusercontent.com/David00/rpi-power-monitor/images/docs/Energy%20Dashboard.png) that I've supplied along with this project.  The individual CTs readings are stored in the database by default and you can also create your own dashboard in Grafana with your own queries. See the [database structure](https://github.com/David00/rpi-power-monitor/wiki/Software-5.-All-About-the-Database#database-structure) section of the Wiki for more information.
 
 ---
 
