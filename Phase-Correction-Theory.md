@@ -38,7 +38,7 @@ It follows that our largest phase error will come from the measurement that take
 
 From the code linked above, you can see that the order of sampling is ct0, ct4, ct1, VOLTAGE, ct2, ct3, ct5.  Therefore, ct0 and ct5 will have the largest amount of phase error since they are the furthest away _in time_ from the voltage sample, whereas ct1 and ct2 will have the smallest amount of phase error).
 
-Here is exactly what it looks like using real data from my board. First, CT5, with the largest phase error:
+Here is exactly what it looks like using real data from my board. First, CT5, with the largest phase error. Remember, these samples are from a purely resistive load, so they should line up with each other if everything was perfect:
 ![](https://raw.githubusercontent.com/David00/rpi-power-monitor/images/docs/CT5-phase-error.png)
 
 And here is CT2 with the smallest phase error:
