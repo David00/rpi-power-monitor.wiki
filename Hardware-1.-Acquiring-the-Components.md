@@ -13,7 +13,7 @@ The remaining components are listed below, which you should be able to source ea
 * One Microchip Analog to Digital Converter [MCP3008](https://www.digikey.com/product-detail/en/microchip-technology/MCP3008-I-P/MCP3008-I-P-ND/319422) 
 * Up to 6 current transformers
 * Bulk UTP cat5e cable to extend the CT leads to your Raspberry Pi (and one RJ45 connector to terminate the cat5e cable).
-* [9V AC Transformer](https://www.amazon.com/gp/product/B00B886CWS)
+* [9V AC Transformer](https://power-monitor.dalbrecht.tech/product/9v-ac-transformer-north-america-only/)
 * Four M2.5 standoffs to support the custom PCB over top of the Raspberry Pi.
 * [Kill-A-Watt energy meter](https://www.amazon.com/P3-P4400-Electricity-Usage-Monitor/dp/B00009MDBU) (or similar)
 * [AC clamp meter](https://www.amazon.com/Meterk-Multimeter-Auto-ranging-Capacitance-Non-contact/dp/B0721MKXBC)
