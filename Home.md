@@ -45,7 +45,7 @@ Please follow the steps in the following order to setup the project. (The sideba
 
 Feel free to jump right in to the Getting Started section linked above. The rest of the Introduction is not vitally important.
 
-![Dashboard](https://raw.githubusercontent.com/David00/rpi-power-monitor/images/docs/Energy%20Dashboard.png)
+![Dashboard](https://raw.githubusercontent.com/David00/rpi-power-monitor/docs/Images/Energy%20Dashboard.png)
 
 
 ## Background

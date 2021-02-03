@@ -30,7 +30,7 @@ All data is saved to a single database named `power_monitor`.  Inside of this da
 
 Here is an overview of the measurements and their fields and tags, followed by a more detailed description of each measurement:
 
-![Database Overview](https://raw.githubusercontent.com/David00/rpi-power-monitor/images/docs/Database%20Measurement%20Overview.png)
+![Database Overview](https://raw.githubusercontent.com/David00/rpi-power-monitor/docs/Images/Database%20Measurement%20Overview.png)
 
 
 #### Measurement: `home_load`

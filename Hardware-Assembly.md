@@ -39,7 +39,7 @@ Here's another table containing all the resistor and capacitor values for the re
 
 Here is a picture of a finished board so you have it for reference:
 
-![](https://raw.githubusercontent.com/David00/rpi-power-monitor/images/docs/finished-pcb.jpg)
+![](https://raw.githubusercontent.com/David00/rpi-power-monitor/docs/Images/finished-pcb.jpg)
 
 
 Here are some general tips:
@@ -52,15 +52,15 @@ Here are some general tips:
 ### !! Watch out for bridges !!
 Here's an example of a bridge that happened when I soldered the op-amp. They can be fixed by simply dragging your iron's tip to *pull* the solder away.
 
-![](https://raw.githubusercontent.com/David00/rpi-power-monitor/images/docs/bridge.jpg)
+![](https://raw.githubusercontent.com/David00/rpi-power-monitor/docs/Images/bridge.jpg)
 
 Setting a camera up like this (or using wearable magnifying glasses) will really help you out in this stage. The op-amp chip is tiny!
 
-![](https://raw.githubusercontent.com/David00/rpi-power-monitor/images/docs/camera-setup.jpg)
+![](https://raw.githubusercontent.com/David00/rpi-power-monitor/docs/Images/camera-setup.jpg)
 
 The notches on the 16-pin socket and MCP should point in towards the center of the board!
 
-![](https://raw.githubusercontent.com/David00/rpi-power-monitor/images/docs/mcp-notch-alignment.jpg)
+![](https://raw.githubusercontent.com/David00/rpi-power-monitor/docs/Images/mcp-notch-alignment.jpg)
 
 When finished, give your PCB a nice scrub with flux cleaner/remover and an old toothbrush, with a final flux remover rinse. I used WD-40 brand Electrical Contact Cleaner Spray.  Do one final check for bridges between pins and pads.
 
@@ -81,7 +81,7 @@ There are 8 wires in a cat5e cable, split up into colored pairs. Each CT will ta
 
 Here is a diagram of the TIA-568B termination standard:
 
-![TIA568-B](https://raw.githubusercontent.com/David00/rpi-power-monitor/images/docs/TIA-568B.png)
+![TIA568-B](https://raw.githubusercontent.com/David00/rpi-power-monitor/docs/Images/TIA-568B.png)
 
 > Take note that the green pair is 'separated' by the blue pair!
 
@@ -98,5 +98,5 @@ If you aren't using all four inputs, it doesn't matter which color you choose. A
 
 Attach your CTs to the cable any way you like... I personally twisted the cat5e and CT leads together and soldered them, followed by heat shrink tubing to protect the bare wire, followed by some PET braided sleeving to protect the cat5e from abrasions during install.  Here's a picture of my finished cable, as an example:
 
-![](https://raw.githubusercontent.com/David00/rpi-power-monitor/images/docs/Cat5e%20with%20CTs.jpg)
+![](https://raw.githubusercontent.com/David00/rpi-power-monitor/docs/Images/Cat5e%20with%20CTs.jpg)
 

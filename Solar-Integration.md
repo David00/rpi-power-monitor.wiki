@@ -6,7 +6,7 @@ Have a source of power generation?  Follow these steps to get this project setup
 
 These steps are intended to be followed for grid-tied solar PV systems. If your PV system is not grid tied, there is still some valuable information here, but you'll have to extract the parts that are necessary for your specific implementation. Since grid-tied is arguably one of the most common, I am focusing the project's efforts on it.
 
-Also note: You don't HAVE to follow these steps if you have solar. These steps are only provided so that you can use the [default project dashboard ](https://raw.githubusercontent.com/David00/rpi-power-monitor/images/docs/Energy%20Dashboard.png) that I've supplied along with this project.  The individual CTs readings are stored in the database by default and you can also create your own dashboard in Grafana with your own queries. See the [database structure](https://github.com/David00/rpi-power-monitor/wiki/Software-5.-All-About-the-Database#database-structure) section of the Wiki for more information.
+Also note: You don't HAVE to follow these steps if you have solar. These steps are only provided so that you can use the [default project dashboard ](https://raw.githubusercontent.com/David00/rpi-power-monitor/docs/Images/Energy%20Dashboard.png) that I've supplied along with this project.  The individual CTs readings are stored in the database by default and you can also create your own dashboard in Grafana with your own queries. See the [database structure](https://github.com/David00/rpi-power-monitor/wiki/Software-5.-All-About-the-Database#database-structure) section of the Wiki for more information.
 
 ---
 
@@ -22,7 +22,7 @@ You need to ensure that all CTs used in this project are reporting POSITIVE read
 
 The easiest way to do this is to check at night when your solar panels aren't producing any power. If you prefer the CLI, you can start the software in terminal mode and make sure the `Watts` readings are all positive for all the CTs you are using. 
 
-Or, if you prefer to use Grafana to check, you can import [this dashboard](https://github.com/David00/rpi-power-monitor/blob/master/docs/Individual%20CT%20%20Voltage%20Dashboard.txt) to view the individual CT readings.
+Or, if you prefer to use Grafana to check, you can import [this dashboard](https://raw.githubusercontent.com/David00/rpi-power-monitor/docs/Dashboards/Individual%20CT%20%20Voltage%20Dashboard.txt) to view the individual CT readings.
 
 If you find any CTs with negative readings, simply reverse the way that the CT is clamped onto the conductor in your panel. Please remember to exercise extreme caution - the mains are always live!
 

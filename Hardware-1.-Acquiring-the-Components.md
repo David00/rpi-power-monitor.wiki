@@ -1,11 +1,11 @@
 This page lists all the hardware required to bring this project to life.  Unfortunately, nearly all of the components, including the custom PCB, have a minimum quantity requirement if you order everything yourself.  Please read this page entirely before purchasing hardware - some of the resistor values depend on the specific current transformers you need, which in turn depend on the diameter and current rating of the cables you intend to monitor.
 
 To make things as easy as possible, I've included a bill-of-materials for LCSC.com. Unfortunately, they don't offer the MCP3008, so you'll have to source that separately.  Here is the BOM for LCSC, which you can import directly in their website:
-[BOM-Minimal-v1.1.xlsx](https://github.com/David00/rpi-power-monitor/blob/master/docs/LCSC_BOM-Minimal-v1.1.xlsx?raw=true)
+[BOM_Latest.xlsx](https://github.com/David00/rpi-power-monitor/raw/docs/Fabrication/BOM_Latest.xlsx)
 
 While my intention is not to commercialize this project, I feel that it is only necessary that I offer a "kit" which includes only the required quantity of components and the custom PCB. If you don't want to source all the components yourself (or you don't want to be forced to pay for hundreds of extra components), check out my [DIY Kit](https://github.com/David00/rpi-power-monitor/wiki/Kit-Offering) page and send me an email.
 
-Otherwise, grab the [gerber fabrication file](https://github.com/David00/rpi-power-monitor/raw/master/docs/Gerber_Fabrication_v1.1.zip) and use it to submit an order with your favorite PCB manufacturer.
+Otherwise, grab the [gerber fabrication file](https://github.com/David00/rpi-power-monitor/raw/docs/Fabrication/Gerber_Latest.zip) and use it to submit an order with your favorite PCB manufacturer.
 
 The remaining components are listed below, which you should be able to source easily online:
 
@@ -60,11 +60,11 @@ Instead, I will explain what is required to use the custom PCB.  The custom PCB 
 
 And here is the previously mentioned TIA-568B cable termination standard:
 
-![](https://raw.githubusercontent.com/David00/rpi-power-monitor/images/docs/TIA-568B.png)
+![](https://raw.githubusercontent.com/David00/rpi-power-monitor/docs/Images/TIA-568B.png)
 
 You should document the channel number associated with each CT _somewhere_ to avoid confusing yourself in the next steps. I labeled the actual CT leads.  Here is my finished CT / cat5e extension.
 
-![](https://raw.githubusercontent.com/David00/rpi-power-monitor/images/docs/Cat5e%20with%20CTs.jpg)
+![](https://raw.githubusercontent.com/David00/rpi-power-monitor/docs/Images/Cat5e%20with%20CTs.jpg)
 
 ---
 

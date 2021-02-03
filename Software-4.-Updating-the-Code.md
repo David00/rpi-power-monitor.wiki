@@ -1,6 +1,6 @@
 ## Updating via Git
 
-<ins>Caution: Following this procedure will update your local `config.py` file and overwrite your calibration constants! We will backup your `config.py` file before updating your code.  If you have not calibrated your unit yet, you don't need to worry about steps 1, 2, or 4.
+<ins>Caution: Following this procedure will update your local `config.py` file and overwrite your calibration constants! We will backup your `config.py` file before updating your code.  If you have not calibrated your unit yet, you don't need to worry about steps 2 or 3.
 
 1. Login to your Pi's terminal, and navigate to the project root directory:
 

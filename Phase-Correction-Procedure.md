@@ -28,7 +28,7 @@ This is a new experimental feature that I deployed in mid July 2020. If you have
 
     #### Current Multiplication Example
 
-    ![](https://raw.githubusercontent.com/David00/rpi-power-monitor/images/docs/extension-cable-annotated.jpg)
+    ![](https://raw.githubusercontent.com/David00/rpi-power-monitor/docs/Images/extension-cable-annotated.jpg)
 
     > The loop on top contains only the hot wire. The loop on bottom contains the ground and neutral wires, which we aren't concerned with at all.
 Ensure that you create the loops in such a way that the electricity flows in the same direction while in the loop. This will have the effect of multiplying the reading from the current transformer.
@@ -36,7 +36,7 @@ Ensure that you create the loops in such a way that the electricity flows in the
 
 2. Install your CT over the hot wire loop. Don't try to force the CT to close - they can break easily. Try to get it over as many loops of the hot wire as you can, but again, don't push it.
 
-    ![](https://raw.githubusercontent.com/David00/rpi-power-monitor/images/docs/extension-cable-with-ct.jpg)
+    ![](https://raw.githubusercontent.com/David00/rpi-power-monitor/docs/Images/extension-cable-with-ct.jpg)
 
 
 3. Plug the CT into the input that this CT will end up being permanently connected to. (It defeats the purpose to do the phase correction for a CT using input #1, and then later use the same CT on input #5 If a particular CT is phase corrected on input channel 1, then that CT should later be connected to input channel 1 during your final installation). 
@@ -102,4 +102,4 @@ Ensure that you create the loops in such a way that the electricity flows in the
 
     Note: You can view the visual results of the calibration in the report that is generated. In the output I pasted above in step 8, you'll see a line that says `file written to ct4-phase-correction-result.html`. Navigate to your Pi's IP address in a web browser to pull up this report. If you zoom in to a very close part of the wave, you should see that the "Phase corrected voltage wave" trace is closer to the current wave than the "Original voltage wave" is.
 
-![](https://raw.githubusercontent.com/David00/rpi-power-monitor/images/docs/phase-corrected-waveform.png)
+![](https://raw.githubusercontent.com/David00/rpi-power-monitor/docs/Images/phase-corrected-waveform.png)

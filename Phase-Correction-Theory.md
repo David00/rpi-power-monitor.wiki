@@ -9,12 +9,12 @@ When it comes time to correct for phase error (on the next page), you'll need to
 ### Phase (Explained)
 Consider the following diagrams of resistive, inductive, and capacitive loads:
 
-![](https://raw.githubusercontent.com/David00/rpi-power-monitor/images/docs/power-factor.png)
+![](https://raw.githubusercontent.com/David00/rpi-power-monitor/docs/Images/power-factor.png)
 
 These hypothetical plots show how the voltage and current wave-forms of the three different types of loads relate to each other. You can see that for a resistive load, the voltage and current waves line up on top of each other perfectly. Their _amplitude_ may not match, but their peaks, troughs, and zeroes all happen at the same _time_.  These waves are said to be _in phase_ with each other. In the inductive and capacitive loads, there is some difference between the voltage and current wave forms. This difference means that these two loads are out of phase. The amount that the current and voltage wave forms are out of phase is called Phi (Φ), and it's measured in degrees. Since power is equal to Voltage x Current, any difference in phase **when there isn't supposed to be one** will introduce a measurement error in the calculations. **Remember: a resistive load has a power factor equal to 1.0.**
 
 Consider the instantaneous power at any given moment in time. Instantaneous power is the instantaneous current * the instantaneous voltage, as shown below:
-![](https://raw.githubusercontent.com/David00/rpi-power-monitor/images/docs/power-factor-annotated.png)
+![](https://raw.githubusercontent.com/David00/rpi-power-monitor/docs/Images/power-factor-annotated.png)
 
 If our _measured_ current wave is slightly out of phase when compared to the voltage wave, our power calculation will not be accurate. Please note that I am talking specifically about **resistive** loads and not capacitive or inductive loads. Capacitive and Inductive loads will always have a phase difference between the voltage and current waves. However, with our purely resistive load, we can assume that the voltage and current wave form are in fact in phase with each other. 
 
@@ -39,10 +39,10 @@ It follows that our largest phase error will come from the measurement that take
 From the code linked above, you can see that the order of sampling is ct0, ct4, ct1, VOLTAGE, ct2, ct3, ct5.  Therefore, ct0 and ct5 will have the largest amount of phase error since they are the furthest away _in time_ from the voltage sample, whereas ct1 and ct2 will have the smallest amount of phase error).
 
 Here is exactly what it looks like using real data from my board. First, CT5, with the largest phase error. Remember, these samples are from a purely resistive load, so they should line up with each other if everything was perfect:
-![](https://raw.githubusercontent.com/David00/rpi-power-monitor/images/docs/CT5-phase-error.png)
+![](https://raw.githubusercontent.com/David00/rpi-power-monitor/docs/Images/CT5-phase-error.png)
 
 And here is CT2 with the smallest phase error:
-![](https://raw.githubusercontent.com/David00/rpi-power-monitor/images/docs/CT2-phase-error.png)
+![](https://raw.githubusercontent.com/David00/rpi-power-monitor/docs/Images/CT2-phase-error.png)
 
 See how much closer the CT2 wave is to the voltage wave when compared to the CT5 wave in the first chart?
 
