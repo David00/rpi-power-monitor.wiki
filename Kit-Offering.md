@@ -1,3 +1,11 @@
+## October 2020 Update
+
+I have received tremendous amounts of feedback and interest in this project, and to help me handle the interest and provide supplies to those interested, I have setup a website where you can see everything I have available and place an order.  Please don't hesitate to reach out to me directly if you have any questions!
+
+https://power-monitor.dalbrecht.tech
+
+---
+
 Since LCSC and other major electronic component distributors impose minimum item quantity restrictions on nearly everything they sell, I feel that it's necessary to at least offer the option for you to purchase a "DIY kit".
 
 The kit is intended to provide the necessary parts that you would otherwise be forced to order extras of, including:
@@ -12,8 +20,3 @@ In summary - if you're interested in the project but you don't have the tools, e
 
 Contact: [github@dalbrecht.tech](mailto:github@dalbrecht.tech)
 
-## October 2020 Update
-
-I have received tremendous amounts of feedback and interest in this project, and to help me handle the interest and provide supplies to those interested, I have setup a website where you can see everything I have available and place an order.  Please don't hesitate to reach out to me directly if you have any questions!
-
-https://power-monitor.dalbrecht.tech
