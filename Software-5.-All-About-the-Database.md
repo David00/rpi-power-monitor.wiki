@@ -4,13 +4,15 @@
 
 1. [Database Structure](#database-structure)
 
-2. [Database Location](#database-location)
+1. [Database Location](#database-location)
 
-3. [Accessing Database Shell](#accessing-database-shell)
+1. [Accessing Database Shell](#accessing-database-shell)
 
-4. [Database Backup](#database-backups)
+1. [Using a Remote InfluxDB Instance](#using-a-remote-influxdb-instance)
 
-5. [Retention Policies](#retention-policies)
+1. [Database Backup](#database-backups)
+
+1. [Retention Policies](#retention-policies)
 
 ---
 
@@ -127,6 +129,12 @@ Once you're in the database, select the `power_monitor` for use with the command
 You can now execute any of the example queries listed above.
 
 Exit the database shell by either pressing `Ctrl + d ` or entering the `exit` command.
+
+---
+
+### Using a Remote InfluxDB Instance
+
+TBD...
 
 ---
 
