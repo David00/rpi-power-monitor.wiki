@@ -12,7 +12,7 @@ There are four modes that the software can run in. Phase, debug, and terminal mo
 
 ### `debug` Mode
 
-<ins>What it does:</ins> takes one set of 2000 samples per input channel, saves the raw data to a file on disk, builds an interactive plot of the raw data, and prepares an HTML file containing the plot for you to inspect.
+<ins>What it does:</ins> takes one set of 2000 samples per input channel, saves the raw data to a file on disk, builds an interactive plot of the raw data, measures the sampling speed, and prepares an HTML file containing the plot for you to inspect.
 
 * Saves data to database: No
 
@@ -21,9 +21,9 @@ There are four modes that the software can run in. Phase, debug, and terminal mo
 
     python3 power-monitor.py debug "Initial Test"
 
-The software will take 2000 samples from each CT input and the voltage channel, and plot them on a chart. A message will be printed to the screen when the chart has been created with a link to the Pi's onboard web server to view the plot. Visit the address from any device on your LAN to see the chart.
+The software will take 2000 samples from each CT input and the voltage channel, and plot them on a chart. A message will be printed to your terminal window when the chart has been created with a link to the Pi's onboard web server to view the plot. Visit the address from any device on your LAN to see the chart. The sampling speed in Kilo-samples per second (KSPS) will also be printed to the screen, and written to the HTML plot.
 
-<ins>Why use it:</ins> This mode will plot the data from all CTs onto an interactive HTML plot. This is very helpful to ensure that your Pi is collecting samples that represent the type of load you are monitoring. You can also use this mode to take a quick snapshot of the harmonics on each channel.
+<ins>Why use it:</ins> This mode will plot the data from all CTs onto an interactive HTML plot. This is very helpful to ensure that your Pi is collecting samples that represent the type of load you are monitoring. You can also use this mode to take a quick snapshot of the harmonics on each channel. You can also use it to measure the sampling speed and benchmark your sampling rate.
 
 ---
 
