@@ -86,6 +86,16 @@ solar_pf = results['ct3']['pf']
 
 Note the lowercase `ct`, and also note that the # sign (comment) has been removed from the beginning of the line.  You can ignore the previous three lines where the variables are set to 0 and just leave them as is.
 
+> If you are using two CTs to monitor each output leg of your solar inverter (assuming it's a split phase 240V output), the section would look like this instead. Let's assume you're using CT2 and CT3:
+
+```
+solar_power = results['ct2']['power'] + results['ct3']['power'] 
+solar_current = results['ct2']['current'] + results['ct3']['current']
+solar_pf = results['ct3']['pf']
+```
+
+> The power factor for solar output should not be summed. You can average the power factor values together if you want, or access the value of the other CT's power factor through the `raw_cts` measurement in the database. See the [Database Structure](https://github.com/David00/rpi-power-monitor/wiki/Software-5.-All-About-the-Database#measurement-raw_cts) page in the Wiki for more info.
+
 <br>
 
 #### Change #3: Correcting the polarity of the current reading for the mains
