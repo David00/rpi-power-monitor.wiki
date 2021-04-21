@@ -2,6 +2,9 @@
 
 A fresh installation of Raspbian Lite is **highly recommended** before continuing.  I do not recommend using the full version of Raspbian, or any boards older than a Pi 3B+.
 
+### IMPORTANT NOTICE:
+>The latest Raspberry Pi kernels have an issue with SPI transfer rates which effectively reduces the SPI bandwidth by 50%. Certain v4.x kernels and v5.x kernels are subject to this issue, and it impacts the accuracy of the power measurements. See [here](https://github.com/raspberrypi/linux/issues/3381) for the official issue. Step # 14 below will apply a known-working kernel version to address the issue.
+
 In summary, the following steps will:
 
 * Update and upgrade your Pi
@@ -12,6 +15,7 @@ In summary, the following steps will:
 * Download the InfluxDB and Grafana docker images
 * Download the source code for this project
 * Install the Python dependencies for the source code
+* Install a specific kernel known to **not** exhibit the known SPI sampling rate issues.
 
 You should assign a static IP address to your Pi and issue the following commands over an SSH connection. There are countless guides on the internet to do this... 
 * [Static IP Address](https://pimylifeup.com/raspberry-pi-static-ip-address/) 
@@ -123,3 +127,12 @@ You should assign a static IP address to your Pi and issue the following command
 
         cd rpi-power-monitor
         pip3 install -r requirements.txt 
+
+11. Kernel Update to resolve the SPI sample rate issue mentioned above. Execute the following command in your terminal:
+
+        sudo rpi-update e1050e94821a70b2e4c72b318d6c6c968552e9a2
+
+    Then, when the download is finished, press `y` to apply. After it applies, reboot your Pi with:
+
+        sudo reboot 0
+
