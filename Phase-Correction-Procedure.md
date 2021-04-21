@@ -8,7 +8,7 @@ Also, having read through the previous section on [phase correction theory](http
 
 Lastly, the procedure below outlines the process for a single current transformer. Here are some suggestions:
 
-* Your current transformers should already be labeled (CT0, CT2, ... CT5)
+* Your current transformers should already be labeled (CT0, CT1, ... CT5)
 * Calibrate a specific current transformer for a specific input channel. Don't use a single CT to calibrate every channel... at this level of precision, all CTs are unique!
 
 
