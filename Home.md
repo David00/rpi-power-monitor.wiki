@@ -41,7 +41,7 @@ Please follow the steps in the following order to setup the project. (The sideba
 5. [Set voltage and calibrate](https://github.com/David00/rpi-power-monitor/wiki/Calibrating-for-Accuracy)
 7. [Setup Services](https://github.com/David00/rpi-power-monitor/wiki/Software-2.-Running-as-a-Service)
 8. [Build your Dashboard](https://github.com/David00/rpi-power-monitor/wiki/Software-3.-Building-your-Dashboard)
-9. [Install in Pour Panel](https://github.com/David00/rpi-power-monitor/wiki/Final-Installation)
+9. [Install in Your Panel](https://github.com/David00/rpi-power-monitor/wiki/Final-Installation)
 
 Feel free to jump right in to the Getting Started section linked above. The rest of the Introduction is not vitally important.
 
