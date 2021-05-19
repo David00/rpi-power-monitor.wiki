@@ -8,6 +8,8 @@
 
 1. [Can this project monitor DC power (batteries and solar panels)?](#can-this-project-monitor-dc-power-batteries-and-solar-panels)
 
+1. [Why is my sample rate low?](#why-is-my-sample-rate-low)
+
 
 
 <br>
@@ -35,6 +37,14 @@ Power strips and extension cables usually have 3 conductors inside them. To dire
 ### Can this project monitor DC power (batteries and solar panels)?
 
 The project as currently published is only for AC power monitoring.  (DC support _might_ be coming in the future).
+
+---
+
+### Why is my sample rate low?
+
+This can happen for a couple of different reasons.  First - the software could be running in the background via the `service` file, and you might be trying to start the software manually in phase or debug mode, essentially running two copies of the software that are trying to access the same resources.  Check if the service file is running the software with: `sudo systemctl status power-monitor`.
+
+Second, your Pi might be running a kernel with a bug that impacts the SPI devices.  Check your kernel version with the command `uname -r`.  If it is version 5, you're likely running into this issue. Known working kernels are `4.19.118` and `4.19.97`.  See [step #14](https://github.com/David00/rpi-power-monitor/wiki/Software-0.-Installation#14-kernel-update-to-resolve-the-spi-sample-rate-issue-mentioned-above-execute-the-following-command-in-your-terminal) in the Installation Instructions to install this specific kernel version.
 
 ---
 
