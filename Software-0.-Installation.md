@@ -128,7 +128,7 @@ You should assign a static IP address to your Pi and issue the following command
         cd rpi-power-monitor
         pip3 install -r requirements.txt 
 
-11. Kernel Update to resolve the SPI sample rate issue mentioned above. Execute the following command in your terminal:
+#### 14. Kernel Update to resolve the SPI sample rate issue mentioned above. Execute the following command in your terminal:
 
         sudo rpi-update e1050e94821a70b2e4c72b318d6c6c968552e9a2
 
