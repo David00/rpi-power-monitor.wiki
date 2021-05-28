@@ -12,11 +12,14 @@ This is a relatively quick and easy process with its own dedicated page. Please 
 
 
 
+
 ---
 
 ### Step 2: Correct for Phase Errors
 
 Here is the [procedure for phase correction](https://github.com/David00/rpi-power-monitor/wiki/Phase-Correction-Procedure) for the individual current transformers. If you're interested in the theory behind this step, I wrote a separate page on it [here](https://github.com/David00/rpi-power-monitor/wiki/Phase-Correction-Theory).
+
+> Note: If you reverse the polarity of your 9V AC transformer... meaning, you plug it into the wall receptacle upside down... some of the calculated values will display negative readings. Changing the direction of the 9V AC transformer changes the phase of the voltage wave from the power monitor's perspective.
 
 ---
 
