@@ -83,6 +83,11 @@ Ensure that you create the loops in such a way that the electricity flows in the
 
     The software is trying to determine the proper `phasecal` value to use to get the power factor as close to 1.0 as possible. 
 
+
+    ## ATTENTION!
+
+    If the software suggests a `phasecal` value higher than 1.x, don't proceed just yet. This implies you are having a sample rate problem.  There is an issue in the latest Linux kernels dealing with sample rates over SPI. Please see the question titled "[Why is my sample rate low?](https://github.com/David00/rpi-power-monitor/wiki/FAQ-&-Troubleshooting#why-is-my-sample-rate-low)" in the FAQ to determine if your Pi is experiencing this issue, and how to fix it if so.
+
 9. Copy the value from the line `Please update the value for ct4 in ct_phase_correction in config.py with the following value:` and open up the file `config.py` in a text editor.
 
 10. Find the [`ct_phase_correction`](https://github.com/David00/rpi-power-monitor/blob/master/config.py#L31) variable. Replace the value for the specific CT you just calibrated with the value you copied. Since I was calibrating CT4, I will replace the value next to `ct4`: 
