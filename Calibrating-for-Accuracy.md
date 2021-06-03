@@ -43,6 +43,8 @@ Unlike the phase correction procedure where you had to use a purely resistive lo
 
 3. Turn on your load and start comparing the `Current` value for the CT that you're calibrating in the Terminal output against the reading on your AC clamp meter.  Monitor the reading from both sources for a few cycles to get an idea of the trend. 
 
+    > Note: it's okay if your clamp meter is reading drastically different from the power monitor at this point. In fact, if you are using anything but a 100A CT, this is expected. The software can't tell what kind of CT you're using, so this part of the calibration is about telling the software how to scale the reading up or down.  If you are using a 20A CT, your `accuracy_calibration` value for that CT will be around 0.20... if you're using a 30A CT, it will be around 0.30, and so on.  A 100A CT will have an accuracy calibration value of around 1.0.
+
 4. Take the reading from the AC clamp meter and divide it by the `Current` value in the terminal output. Example:
 
         Suppose my AC clamp meter shows a reading of approximately: 32.34
