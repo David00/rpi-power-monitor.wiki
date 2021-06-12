@@ -51,6 +51,7 @@ This variable contains settings for each CT, so we'll need to change the CT's `t
         },
 
 
+#### Doubling a CT's measurement for 240V circuits
 Now, if your solar inverter has two output legs (very common in USA to have a 240V split-phase output inverter), you might need to make one more change.  If you are only monitoring one of the inverter's output legs, you'll have to double the measurement. If you are monitoring both of the inverter's output legs, you don't need to do this. Or, if your inverter has only one output, you don't need to do this.
 
 To double the reading from the single CT, simply add a `* 2` to the power and current variables for the specific CT measuring your solar inverter. To continue my example above with CT3, here's how that section in the results variable will look when I'm done:
