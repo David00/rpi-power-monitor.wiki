@@ -31,7 +31,6 @@ Here's another table containing all the resistor and capacitor values for the re
 | C7        | 100 nF | Plastic Film |
 | C8        | 10 nF  | Plastic Film |
 | C9        | 10 nF  | Plastic Film |
-| L1        | ----   | Wire Link |
 
 ---
 
@@ -78,6 +77,8 @@ The PCB has 6 inputs dedicated to current transformers:
 If you need to extend your CTs, or use more than 2 inputs, you'll likely end up using the RJ-45 jack and cat5e cable. If you want to extend your 3.5mm cables, the OpenEnergyMonitor project has discussed that [here](https://learn.openenergymonitor.org/electricity-monitoring/ct-sensors/extending-ct-cable).
 
 There are 8 wires in a cat5e cable, split up into colored pairs. Each CT will take a single pair of like-colored wires. One end of your cat5e cable will be terminated with a RJ-45, according to the TIA-568B standard (see pics below). On the other end, you'll attach your CTs to the pairs of colored wires that you intend to use.
+
+If you are unable to crimp an RJ-45 jack onto your cable, or have trouble following the TIA-568B standard, you can use a RJ-45 breakout terminal block, like [this one](https://www.digikey.com/en/products/detail/adafruit-industries-llc/2913/7244961).
 
 Here is a diagram of the TIA-568B termination standard:
 
