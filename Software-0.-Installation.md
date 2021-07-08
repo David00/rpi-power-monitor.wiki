@@ -47,7 +47,7 @@ I've recently built a custom Raspberry Pi OS Lite image that you can flash direc
 
 1. Your Pi should boot and connect to your network. Note your Pi's IP address by entering the command `ifconfig | grep -E "eth0|wlan0" -A 1`. 
 
-    If you connected your Pi to a cable, you should see your address below the `eth0` interface. If you connected it to Wi-Fi, you should see your address below the `wlan0` interface. In both cases, the IP address is listed immediately after `inet`. Example: `inet 192.168.1.123`
+    If you connected your Pi to a cable, you should see your address below the `eth0` interface. If you connected it to Wi-Fi, you should see your address below the `wlan0` interface. In either case, the IP address is listed immediately after `inet`. Example: `inet 192.168.1.123`
 
 1. Ideally, you should assign a static IP address to your Raspberry Pi so that you can always reach it at the same IP address. This is also a necessity if you setup port forwarding on your network's router to reach the power monitor dashboard from outside your home network. Here's a guide on how to set a static IP address: ([Static IP Address](https://pimylifeup.com/raspberry-pi-static-ip-address/) )
 
