@@ -1,9 +1,86 @@
 ## Installation
 
-A fresh installation of Raspbian Lite is **highly recommended** before continuing.  I do not recommend using the full version of Raspbian, or any boards older than a Pi 3B+.
-
 ### IMPORTANT NOTICE:
 >The latest Raspberry Pi kernels have an issue with SPI transfer rates which effectively reduces the SPI bandwidth by 50%. Certain v4.x kernels and v5.x kernels are subject to this issue, and it impacts the accuracy of the power measurements. See [here](https://github.com/raspberrypi/linux/issues/3381) for the official issue. Step # 14 below will apply a known-working kernel version to address the issue.
+
+## Custom Raspbian Lite Image Installation
+
+I've recently built a custom Raspberry Pi OS Lite image that you can flash directly to your microSD card to ease the setup process. See [further down](#manual-installation-steps) for manual installation steps if you do not want to use the custom image. Otherwise, grab your microSD card and continue reading!
+
+1. Download the Raspberry Pi OS image. [(Click here)](https://github.com/David00/rpi-power-monitor/releases/download/v0.1.0/Raspberry-Pi-OS-Lite_powermon-v0.1.0.zip)
+
+    > Note: My image currently ships with a v4 kernel, which prevents the Pi from using USB boot without manual intervention. When the Linux kernel contributors have a fix for the SPI issue mentioned in the important notice above, I will update this image to use a v5 kernel, which will allow you to flash the image to a USB boot drive instead.
+
+1. Flash your microSD card with the image. I recommend using the [Raspberry Pi Imager](https://www.raspberrypi.org/software/), but other tools such as Rufus, EtcherIO, etc, will work.
+
+1. Prepare your network connection.  The Pi will attempt to download the required Docker images on first boot, but you'll need to have the network connection ready to go.
+
+    * Wi-Fi: remove/re-insert your microSD card into your PC. A drive should be mounted, called `Boot`. Inside the `Boot` drive, there is a file called `powermon-wpa-supplicant.txt`.  Open this file with a text editor.
+
+        Your Wi-Fi network is hopefully using WPA2 security, so find the WPA2 section and remove all the `#` from the beginning of the lines for the network definition. For example, the section looks like this before editing:
+
+        ```
+        ## WPA/WPA2 secured
+        #network={
+        #  ssid="put SSID here"
+        #  psk="put password here"
+        #}
+        ```
+
+        And afterwards, it should look like this:
+
+        ```
+        # WPA/WPA2 secured
+        network={
+          ssid="Your SSID"
+          psk="yourSecurePassword"
+        }
+        ```
+
+        > Note: If your SSID is hidden, add the text `scan_ssid=1` on a new line below the line with `psk=`
+
+        Save and close the file, then safely remove the microSD card from your PC.
+
+    * Wired connection: Simply plug your network cable into the Raspberry Pi (DHCP assumed).
+
+1. Insert the card to your Pi.  You'll need a way to find the IP address of your Pi, and if you're not sure how to do that without a monitor, connect a monitor and keyboard to your Pi now. Then, power on your Pi.
+
+1. Your Pi should boot and connect to your network. Note your Pi's IP address by entering the command `ifconfig | grep -E "eth0|wlan0" -A 1`. 
+
+    If you connected your Pi to a cable, you should see your address below the `eth0` interface. If you connected it to Wi-Fi, you should see your address below the `wlan0` interface. In both cases, the IP address is listed immediately after `inet`. Example: `inet 192.168.1.123`
+
+1. Ideally, you should assign a static IP address to your Raspberry Pi so that you can always reach it at the same IP address. This is also a necessity if you setup port forwarding on your network's router to reach the power monitor dashboard from outside your home network. Here's a guide on how to set a static IP address: ([Static IP Address](https://pimylifeup.com/raspberry-pi-static-ip-address/) )
+
+1. Now is a good time to connect to the Pi via SSH. If you're not sure what SSH is, see [here](https://pimylifeup.com/raspberry-pi-ssh/). (You'll need SSH eventually because keeping a monitor and keyboard connected to a project like this is not reasonable. If you don't know how to use it, now is the time to learn!)
+
+1. Assuming your Pi connected to the internet when it booted up for the first time, the two Docker images should have been downloaded.  This can take several minutes even on a fast internet connection, so give it time. Check to see if the Docker images have been downloaded with the following commands:
+
+    ```
+    docker image list
+    docker ps -a
+    ```
+
+    If you don't see anything in the output from either command above, you'll need to download the docker images manually with the following commands. Run one at a time.
+
+    ```
+    docker run -d --restart always --name grafana -p 3000:3000 grafana/grafana:7.3.7
+    docker run -d --restart always --name influx -p 8086:8086 -v /opt/influxdb:/var/lib/influxdb influxdb:1.8.3
+    ```
+
+1. A `systemd` service file is already created for you - it just needs to be activated. This is the file that controls the automatic power monitor start on boot, and will restart the power monitor if it fails for whatever reason.  I recommend waiting to enable the systemd service file until after you've calibrated your unit and are ready for final install - that way, you avoid the all-too-common mistake of starting the software manually in calibration mode when it's already running in the background.
+
+    To enable the systemd service file, run the following commands:
+
+    ```
+    sudo systemctl enable power-monitor
+    sudo systemctl start power-monitor
+    ```
+   
+
+## Manual Installation Steps
+
+A fresh installation of Raspbian Lite is **highly recommended** before continuing.  I do not recommend using the full version of Raspbian, or any boards older than a Pi 3B+.
+
 
 In summary, the following steps will:
 
