@@ -53,6 +53,8 @@ I've recently built a custom Raspberry Pi OS Lite image that you can flash direc
 
 1. Now is a good time to connect to the Pi via SSH. If you're not sure what SSH is, see [here](https://pimylifeup.com/raspberry-pi-ssh/). (You'll need SSH eventually because keeping a monitor and keyboard connected to a project like this is not reasonable. If you don't know how to use it, now is the time to learn!)
 
+    >The credentials for SSH access use the default Raspberry Pi credentials: Username: pi Password: raspberry
+
 1. Assuming your Pi connected to the internet when it booted up for the first time, the two Docker images should have been downloaded.  This can take several minutes even on a fast internet connection, so give it time. Check to see if the Docker images have been downloaded with the following commands:
 
     ```
