@@ -16,7 +16,7 @@ The remaining components are listed below, which you should be able to source ea
 * [9V AC Transformer](https://power-monitor.dalbrecht.tech/product/9v-ac-transformer-north-america-only/)
 * Four M2.5 standoffs to support the custom PCB over top of the Raspberry Pi.
 * [Kill-A-Watt energy meter](https://www.amazon.com/P3-P4400-Electricity-Usage-Monitor/dp/B00009MDBU) (or similar)
-* [AC clamp meter](https://www.amazon.com/Meterk-Multimeter-Auto-ranging-Capacitance-Non-contact/dp/B0721MKXBC)
+* [AC clamp meter](https://www.amazon.com/s?k=ac+clamp+meter)
 * A high powered [purely-resistive load](https://www.homedepot.com/p/HDX-600-Watt-Halogen-Portable-Work-Light-H600P/307697514) (see the bottom of this page for more details)
 * A "light-duty" extension cord (16AWG or smaller)
 
