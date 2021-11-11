@@ -20,6 +20,14 @@ This code accompanies DIY circuitry (see the references above) that supports mon
 
 ---
 
+## Where can I get it?
+
+I am offering DIY kits, presoldered PCBs, and a variety of current transformers to use with my project. 
+
+Please see https://power-monitor.dalbrecht.tech/ for more information.
+
+---
+
 This Wiki serves to document my project in depth so that others can adapt it to meet their own personal needs.  Throughout the Wiki, there are discussions of electrical theory, optional suggestions, and important requirements that must be followed. Before proposing a quick-start path through this project, a disclaimer is required:
 
 
