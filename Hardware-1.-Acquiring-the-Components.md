@@ -3,16 +3,16 @@ This page lists all the hardware required to bring this project to life.  Unfort
 To make things as easy as possible, I've included a bill-of-materials for LCSC.com. Unfortunately, they don't offer the MCP3008, so you'll have to source that separately.  Here is the BOM for LCSC, which you can import directly in their website:
 [BOM_Latest.xlsx](https://github.com/David00/rpi-power-monitor/raw/docs/Fabrication/BOM_Latest.xlsx)
 
-While my intention is not to commercialize this project, I feel that it is only necessary that I offer a "kit" which includes only the required quantity of components and the custom PCB. If you don't want to source all the components yourself (or you don't want to be forced to pay for hundreds of extra components), check out my [DIY Kit](https://github.com/David00/rpi-power-monitor/wiki/Kit-Offering) page and send me an email.
+While my intention is not to commercialize this project, I feel that it is only necessary that I offer a "kit" which includes only the required quantity of components and the custom PCB. If you don't want to source all the components yourself (or you don't want to be forced to pay for hundreds of extra components), check out my [website](https://power-monitor.dalbrecht.tech/) where you can order a kit and current sensors.
 
-Otherwise, grab the [gerber fabrication file](https://github.com/David00/rpi-power-monitor/raw/docs/Fabrication/Gerber_Latest.zip) and use it to submit an order with your favorite PCB manufacturer.
+If you'd like to source everything else yourself, grab the [gerber fabrication file](https://github.com/David00/rpi-power-monitor/raw/docs/Fabrication/Gerber_Latest.zip) and use it to submit an order with your favorite PCB manufacturer.
 
 The remaining components are listed below, which you should be able to source easily online:
 
 * Raspberry Pi 4B (2GB) with power supply and at least a 32GB microSD card.
 * One Microchip Analog to Digital Converter [MCP3008](https://www.digikey.com/product-detail/en/microchip-technology/MCP3008-I-P/MCP3008-I-P-ND/319422) 
 * Up to 6 current transformers
-* Bulk UTP cat5e cable to extend the CT leads to your Raspberry Pi (and one RJ45 connector to terminate the cat5e cable).
+* Bulk UTP cat5e cable to extend the CT leads to your Raspberry Pi (and one shielded RJ45 connector to terminate the cat5e cable).
 * [9V AC Transformer](https://power-monitor.dalbrecht.tech/product/9v-ac-transformer-north-america-only/)
 * Four M2.5 standoffs to support the custom PCB over top of the Raspberry Pi.
 * [Kill-A-Watt energy meter](https://www.amazon.com/P3-P4400-Electricity-Usage-Monitor/dp/B00009MDBU) (or similar)
@@ -29,7 +29,7 @@ In the [previous step](https://github.com/David00/rpi-power-monitor/wiki/Getting
 * For my 100A subpanel: YHDC SCT-013-000 (which has a 13mm opening). 
 * For my 200A main panel: PZCT-02 (which has a 16mm opening)
 
-> IMPORTANT: The current transformer should be of the "current output" type. The two CTs listed above are suitable, but if you seek out a different CT, ensure that it outputs a _current_ and not a _voltage_.  Refer to the datasheet of the CT sensor you choose (if it differs from the 2 options I've listed above) to make sure it puts out a current.
+> IMPORTANT: The current transformer should be of the "current output" type. The two CTs listed above are suitable, but if you seek out a different CT, ensure that it outputs a _current_ and not a _voltage_.  Refer to the datasheet of the CT sensor you choose (if it differs from the 2 options I've listed above) to make sure it puts out a current.  All of the CTs available on my [website](https://power-monitor.dalbrecht.tech/) were designed to work specifically with this project.
 
 The value of the resistors used on the board depends on the current transformer that is providing the input data. If you purchase different CTs other than those listed above, you must recalculate the burden resistor value according to the theory [here](https://learn.openenergymonitor.org/electricity-monitoring/ct-sensors/interface-with-arduino#calculating-a-suitable-burden-resistor-size). Note: the reference voltage used in the burden resistor calculation is 3.3V, not 5V.  Always round the calculated burden resistance value **down** to the nearest integer to prevent an overvoltage event on the ADC input.
 
@@ -37,6 +37,7 @@ One burden resistor per CT is required. Here are the values used for the sensors
 
 * The YHDC 100A CT (SCT-013-000) requires a burden resistor of 22Ω.
 * The PZCT-02 100A CT requires a burden resistor of 10Ω.
+* All CTs on my website require a burden resistor of 22Ω.
 
 > The diameter and current capacity of the wires you intend to monitor determine which CT you'll ultimately need. Since both the YHDC and PZCT sensors are suitable for up to 100A, the diameter of your mains will determine which one you should get. If your mains are <= 12mm in diameter (including insulation), go with the YHDC brand. They are a better quality sensor. Also, I would not recommend using a current transformer rated for 100A to measure 15A or 20A circuits. I have current transformers rated for as low as 20A available in [my shop](https://power-monitor.dalbrecht.tech/product-category/current-transformers/), and they include the proper value burden resistor.
 
