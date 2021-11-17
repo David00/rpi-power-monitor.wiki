@@ -2,6 +2,8 @@
 
 ## FAQ
 
+1. [Does this work for 230V grids?](#does-this-work-for-230v-grids)
+
 1. [Does it matter which direction the current transformer is installed over a wire?](#does-it-matter-which-direction-the-current-transformer-is-installed-over-a-wire)
 
 1. [My CT is installed over a wire, but I'm not seeing any data. Why?](#my-ct-is-installed-over-a-wire-but-im-not-seeing-any-data-why)
@@ -13,6 +15,10 @@
 
 
 <br>
+
+### Does this work for 230V grids?
+
+Yes. This project requires a step down AC transformer to bring your local grid voltage down to ~ 9V AC so that grid voltage samples can be taken safely. A 120V to 9V AC transformer is [available in my shop](https://power-monitor.dalbrecht.tech/product/9v-ac-transformer-north-america-only/).
 
 
 ### Does it matter which direction the current transformer is installed over a wire?
