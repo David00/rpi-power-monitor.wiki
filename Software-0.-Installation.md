@@ -1,11 +1,13 @@
 ## Installation
 
+This project is only supported on a Pi 3B+ or Pi 4B.
+
 ### IMPORTANT NOTICE:
 >The latest Raspberry Pi kernels have an issue with SPI transfer rates which effectively reduces the SPI bandwidth by 50%. Certain v4.x kernels and v5.x kernels are subject to this issue, and it impacts the accuracy of the power measurements. See [here](https://github.com/raspberrypi/linux/issues/3381) for the official issue. Step # 14 below will apply a known-working kernel version to address the issue.
 
 ## Custom Raspbian Lite Image Installation
 
-I've recently built a custom Raspberry Pi OS Lite image that you can flash directly to your microSD card to ease the setup process. See [further down](#manual-installation-steps) for manual installation steps if you do not want to use the custom image. Otherwise, grab your microSD card and continue reading!
+My custom Pi OS image is ready to flash onto your SD card and make the initial setup and installation quicker and easier. See [further down](#manual-installation-steps) for manual installation steps if you do not want to use the custom image. Otherwise, grab your microSD card and continue reading!
 
 1. Download the Raspberry Pi OS image. [(Click here)](https://github.com/David00/rpi-power-monitor/releases/download/v0.1.0/Raspberry-Pi-OS-Lite_powermon-v0.1.0.zip)
 
