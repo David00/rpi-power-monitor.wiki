@@ -6,7 +6,7 @@ You can use any one of these (or all of them, if you'd like!)
 
 * Home Power Dashboard: Ideal for an overview of home power usage and supports solar panel integration. ([Screenshot](https://raw.githubusercontent.com/David00/rpi-power-monitor/docs/Images/Energy%20Dashboard.png)) ([JSON Model](https://raw.githubusercontent.com/David00/rpi-power-monitor/docs/Dashboards/Home%20Power%20Dashboard.json))
 
-* Individual CT Data: This displays the power and power-factor for individual CTs. Ideal if you are measuring individual circuits. ([Screenshot](https://raw.githubusercontent.com/David00/rpi-power-monitor/docs/Images/Individual%20CT%20Data%20Dashboard.png)) ([JSON Model](https://raw.githubusercontent.com/David00/rpi-power-monitor/docs/Dashboards/Individual%20CT%20%20Voltage%20Dashboard.txt))
+* Individual CT Data: This displays the power and power-factor for individual CTs. Ideal if you are measuring individual circuits. ([Screenshot](https://raw.githubusercontent.com/David00/rpi-power-monitor/docs/Images/Individual%20CT%20Data%20Dashboard.png)) ([JSON Model](https://raw.githubusercontent.com/David00/rpi-power-monitor/docs/Dashboards/Individual%20CT%20Data_v2.txt))
 
 To use these dashboards, you need to first check the prerequisites below, and then go through the [Initial Grafana Setup](#initial-grafana-setup) below.  Once you've completed the initial Grafana setup, you can import any of the dashboards above.
 
