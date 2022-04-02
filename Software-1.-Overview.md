@@ -40,10 +40,10 @@ The software will take 2000 samples from each CT input and the voltage channel, 
 Read the prompts and follow the instructions. 
 
 ```
-Which CT number are you calibrating? Enter the number of the CT label [0 - 5], NOT the input channel that the CT is using: 0
+Which CT number are you calibrating? Enter the number of the CT label [1 - 6], NOT the input channel that the CT is using: 1
 
 #------------------------------------------------------------------------------#
-# IMPORTANT: Make sure that current transformer ct0 is installed over          #
+# IMPORTANT: Make sure that current transformer ct1 is installed over          #
 #            a purely resistive load and that the load is turned on            #
 #            before continuing with the calibration!                           #
 #------------------------------------------------------------------------------#
@@ -70,7 +70,7 @@ Sample Output: (Note: Only CT1 is installed and reading data in my example below
 
 ```
 +---------+--------+----------+-------+-------+--------+-------+
-|         |  CT0   |   CT1    |  CT2  |  CT3  |  CT4   |  CT5  |
+|         |  CT1   |   CT2    |  CT3  |  CT4  |  CT5   |  CT6  |
 +---------+--------+----------+-------+-------+--------+-------+
 |  Watts  | -0.36  | 1807.642 | 0.305 | 0.883 |  -0.2  | 0.734 |
 | Current | 0.121  |  14.765  | 0.113 | 0.221 | 0.115  | 0.111 |
