@@ -9,6 +9,8 @@ This project is only supported on a Pi 3B+ or Pi 4B.
 
 My custom Pi OS image is ready to flash onto your SD card and make the initial setup and installation quicker and easier. See [further down](#manual-installation-steps) for manual installation steps if you do not want to use the custom image. Otherwise, grab your microSD card and continue reading!
 
+> Note: This image is currently only for "older" Raspberry Pi 4s. The latest ones (as of mid-2022) have a newer bootloader that will not boot my image. If you the message "This board requires newer software" when trying to boot my image, you will have to flash a stock Raspberry Pi OS Lite image, and follow the manual installation steps further down on this page.
+
 1. Download the Raspberry Pi OS image. [(Click here)](https://github.com/David00/rpi-power-monitor/releases/download/v0.1.0/Raspberry-Pi-OS-Lite_powermon-v0.1.0.zip)
 
     > Note: My image currently ships with a v4 kernel, which prevents the Pi from using USB boot without manual intervention. When the Linux kernel contributors have a fix for the SPI issue mentioned in the important notice above, I will update this image to use a v5 kernel, which will allow you to flash the image to a USB boot drive instead.
