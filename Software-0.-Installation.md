@@ -89,7 +89,7 @@ A fresh installation of Raspbian Lite is **highly recommended** before continuin
 In summary, the following steps will:
 
 * Update and upgrade your Pi
-* Install Python 3.7 & pip
+* Install Python 3 & pip
 * Install Git
 * Install Nginx (optional, but recommended for viewing raw data - more on this in the project Wiki)
 * Install Docker
@@ -108,9 +108,9 @@ You should assign a static IP address to your Pi and issue the following command
 
         sudo apt-get update && sudo apt-get upgrade
 
-2. Install Python 3.7, Git, Pip, and Nginx:
+2. Install Python 3, Git, Pip, and Nginx:
 
-        sudo apt-get install python3.7 python3-pip git nginx
+        sudo apt-get install python3 python3-pip git nginx
 
 3. Install Docker
 
@@ -186,8 +186,8 @@ You should assign a static IP address to your Pi and issue the following command
 
 7. Download and run the Grafana and InfluxDB Docker images
         
-        docker run -d --restart always --name grafana -p 3000:3000 grafana/grafana:7.3.7
-        docker run -d --restart always --name influx -p 8086:8086 -v /opt/influxdb:/var/lib/influxdb influxdb:1.8.3
+        docker run -d --restart always --name grafana -p 3000:3000 grafana/grafana:8.5.4
+        docker run -d --restart always --name influx -p 8086:8086 -v /opt/influxdb:/var/lib/influxdb influxdb:1.8.10
 
 8. Run `docker ps` and confirm that the two docker containers are running. Here is what the output should look like. Your container IDs will be different, but the rest should be the same.
 
