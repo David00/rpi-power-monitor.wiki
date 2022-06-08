@@ -69,8 +69,8 @@ My custom Pi OS image is ready to flash onto your SD card and make the initial s
     If you don't see anything in the output from either command above, you'll need to download the docker images manually with the following commands. Run one at a time.
 
     ```
-    docker run -d --restart always --name grafana -p 3000:3000 grafana/grafana:7.3.7
-    docker run -d --restart always --name influx -p 8086:8086 -v /opt/influxdb:/var/lib/influxdb influxdb:1.8.3
+    docker run -d --restart always --name grafana -p 3000:3000 grafana/grafana:8.1.8
+    docker run -d --restart always --name influx -p 8086:8086 -v /opt/influxdb:/var/lib/influxdb influxdb:1.8.10
     ```
 
 1. A `systemd` service file is already created for you - it just needs to be activated. This is the file that controls the automatic power monitor start on boot, and will restart the power monitor if it fails for whatever reason.  I recommend waiting to enable the systemd service file until after you've calibrated your unit and are ready for final install - that way, you avoid the all-too-common mistake of starting the software manually in calibration mode when it's already running in the background.
@@ -188,7 +188,7 @@ You should assign a static IP address to your Pi and issue the following command
 
 7. Download and run the Grafana and InfluxDB Docker images
         
-        docker run -d --restart always --name grafana -p 3000:3000 grafana/grafana:8.5.4
+        docker run -d --restart always --name grafana -p 3000:3000 grafana/grafana:8.1.8
         docker run -d --restart always --name influx -p 8086:8086 -v /opt/influxdb:/var/lib/influxdb influxdb:1.8.10
 
 8. Run `docker ps` and confirm that the two docker containers are running. Here is what the output should look like. Your container IDs will be different, but the rest should be the same.
