@@ -213,9 +213,18 @@ You should assign a static IP address to your Pi and issue the following command
 
 #### 14. Kernel Update to resolve the SPI sample rate issue mentioned above. Execute the following command in your terminal:
 
-        sudo rpi-update e1050e94821a70b2e4c72b318d6c6c968552e9a2
+    sudo rpi-update e1050e94821a70b2e4c72b318d6c6c968552e9a2
 
-    Then, when the download is finished, press `y` to apply. After it applies, reboot your Pi with:
+Then, when the download is finished, press `y` to apply. After it applies, reboot your Pi with:
 
-        sudo reboot 0
+    sudo reboot 0
+
+
+After applying the kernel update, if your Pi fails to boot and displays the message `start4.elf is not compatible` on the screen, you'll have to manually upgrade the Pi GPU firmware files on your microSD card.  Reinsert your card back into your computer, and open up the boot partition on the card.  The following two files need to be replaced with newer versions: `start4.elf` and `fixup4.dat`
+
+I've zipped the files here [(RPI 4 GPU Firmware.zip)](https://github.com/David00/rpi-power-monitor/files/8894018/RPI.4.GPU.Firmware.zip), but if you want to get them from the source, see my comment [here](https://github.com/David00/rpi-power-monitor/issues/53#issuecomment-1154356586).
+
+Once you have the two files, copy/paste them into the root level directory of the boot partition on your microSD card.  It should ask if you want to replace the existing files, so answer yes.
+
+After that, you should be able to boot your Pi.
 
