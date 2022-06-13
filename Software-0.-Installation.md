@@ -9,7 +9,6 @@ This project is only supported on a Pi 3B+ or Pi 4B.
 
 My custom Pi OS image is ready to flash onto your SD card and make the initial setup and installation quicker and easier. See [further down](#manual-installation-steps) for manual installation steps if you do not want to use the custom image. Otherwise, grab your microSD card and continue reading!
 
-> Note: This image is currently only for "older" Raspberry Pi 4s. The latest ones (as of mid-2022) have a newer bootloader that will not boot my image. If you the message "This board requires newer software" when trying to boot my image, you will have to flash a stock Raspberry Pi OS Lite image, and follow the manual installation steps further down on this page.
 
 1. Download the Raspberry Pi OS image. [(Click here)](https://github.com/David00/rpi-power-monitor/releases/download/v0.1.0/Raspberry-Pi-OS-Lite_powermon-v0.1.0.zip)
 
@@ -49,7 +48,9 @@ My custom Pi OS image is ready to flash onto your SD card and make the initial s
 
 1. Insert the card to your Pi.  You'll need a way to find the IP address of your Pi, and if you're not sure how to do that without a monitor, connect a monitor and keyboard to your Pi now. Then, power on your Pi.
 
-1. Your Pi should boot and connect to your network. Note your Pi's IP address by entering the command `ifconfig | grep -E "eth0|wlan0" -A 1`. 
+1. Your Pi should boot and connect to your network.  If it fails to boot and you see a message that says `start4.elf: is not compatible`, go to [step 15](#15-gpu-firmware-update-fixes-start4elf-is-not-compatible) and apply the GPU Firmware update. After that, your Pi should startup fine, and you can continue with the setup from here.
+
+    Note your Pi's IP address by entering the command `ifconfig | grep -E "eth0|wlan0" -A 1`. 
 
     If you connected your Pi to a cable, you should see your address below the `eth0` interface. If you connected it to Wi-Fi, you should see your address below the `wlan0` interface. In either case, the IP address is listed immediately after `inet`. Example: `inet 192.168.1.123`
 
@@ -220,6 +221,7 @@ Then, when the download is finished, press `y` to apply. After it applies, reboo
     sudo reboot 0
 
 
+#### 15. GPU Firmware Update (fixes `start4.elf is not compatible`)
 After applying the kernel update, if your Pi fails to boot and displays the message `start4.elf is not compatible` on the screen, you'll have to manually upgrade the Pi GPU firmware files on your microSD card.  Reinsert your card back into your computer, and open up the boot partition on the card.  The following two files need to be replaced with newer versions: `start4.elf` and `fixup4.dat`
 
 I've zipped the files here [(RPI 4 GPU Firmware.zip)](https://github.com/David00/rpi-power-monitor/files/8894018/RPI.4.GPU.Firmware.zip), but if you want to get them from the source, see my comment [here](https://github.com/David00/rpi-power-monitor/issues/53#issuecomment-1154356586).
