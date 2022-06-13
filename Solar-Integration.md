@@ -26,6 +26,8 @@ Or, if you prefer to use Grafana to check, you can import [this dashboard](https
 
 If you find any CTs with negative readings, simply reverse the way that the CT is clamped onto the conductor in your panel. Please remember to exercise extreme caution - the mains are always live!
 
+Note: The CT measuring your solar inverter output should also read positive during solar production.
+
 **Double check that all your CTs are reporting positive values AT NIGHT before proceeding.** Having CTs with the incorrect orientation is the number one reason that this process will fail!
 
 ---
