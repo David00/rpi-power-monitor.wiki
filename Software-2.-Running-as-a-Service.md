@@ -38,7 +38,7 @@ Ideally, you should do this when you are completely finished with the setup and 
 	StartLimitInterval=120
 	StartLimitBurst=5
 	User=pi
-	ExecStart=/usr/bin/python3.7 /home/pi/rpi-power-monitor/power-monitor.py
+	ExecStart=/usr/bin/python3 /home/pi/rpi-power-monitor/power-monitor.py
 
 	[Install]
 	WantedBy=multi-user.target
