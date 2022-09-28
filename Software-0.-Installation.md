@@ -189,7 +189,7 @@ You should assign a static IP address to your Pi and issue the following command
 
 7. Download and run the Grafana and InfluxDB Docker images
         
-        docker run -d --restart always --name grafana -p 3000:3000 grafana/grafana:8.1.8
+        docker run -d --restart always --name grafana -p 3000:3000 -v /opt/grafana:/var/lib/grafana grafana/grafana:8.1.8
         docker run -d --restart always --name influx -p 8086:8086 -v /opt/influxdb:/var/lib/influxdb influxdb:1.8.10
 
 8. Run `docker ps` and confirm that the two docker containers are running. Here is what the output should look like. Your container IDs will be different, but the rest should be the same.
