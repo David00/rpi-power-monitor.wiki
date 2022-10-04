@@ -70,7 +70,7 @@ My custom Pi OS image is ready to flash onto your SD card and make the initial s
     If you don't see anything in the output from either command above, you'll need to download the docker images manually with the following commands. Run one at a time.
 
     ```
-    docker run -d --user 0 --restart always --name grafana -p 3000:3000 grafana/grafana:8.1.8
+    docker run -d --user 0 --restart always --name grafana -p 3000:3000 -v /opt/grafana:/var/lib/grafana grafana/grafana:8.1.8
     docker run -d --restart always --name influx -p 8086:8086 -v /opt/influxdb:/var/lib/influxdb influxdb:1.8.10
     ```
 
