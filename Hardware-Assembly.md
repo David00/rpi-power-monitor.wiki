@@ -1,15 +1,15 @@
 ## Before You Begin...
 
-I put together the following chart for you to fill out as you plan and assemble your power monitor. This will help prevent making any errors with resistor values and CT mappings.
+I put together the following chart for you to fill out as you plan and assemble your power monitor. This will help prevent making any errors with resistor values and CT mappings.  Note that the PCB markings have labels for CT0 - CT5, but the table below uses CT1 - CT6. This is because I have updated the software to name the channels 1 - 6 instead of 0 - 5. So, try to ignore the markings on the PCB, and go with the table below. (This will be fixed in a future PCB revision)
 
 | Input Source | CT # | CT Sensor Model # | Burden Resistor Value | PCB Resistor # |
 |------------------|---------------------|-------------------|-----------------------|----------------|
-| Cat5e: Orange           | 0                   |                   |                       | R0 |
-| Cat5e: Green            | 1                   |                   |                       | R1 |
-| Cat5e: Blue             | 2                   |                   |                       | R2 |
-| Cat5e: Brown            | 3                   |                   |                       | R3 |
-| 3.5mm jack (pcb label CT4) | 4 | | | R8 |
-| 3.5mm jack (pcb label CT5) | 5 | | | R9 |
+| Cat5e: Orange           | 1                   |                   |                       | R0 |
+| Cat5e: Green            | 2                   |                   |                       | R1 |
+| Cat5e: Blue             | 3                   |                   |                       | R2 |
+| Cat5e: Brown            | 4                   |                   |                       | R3 |
+| 3.5mm jack (pcb label CT4) | 5 | | | R8 |
+| 3.5mm jack (pcb label CT5) | 6 | | | R9 |
  
 Make sure you have double checked your burden resistor values as the value has a direct connection to the accuracy and safety of the project. I covered burden resistors in more detail in the previous section, [Hardware 1](https://github.com/david00/rpi-power-monitor/wiki/Hardware-1.-Acquiring-the-Components#a-note-on-current-transformers), which includes the resistor values for the two types of current transformers I used, along with a link to a page explaining how to manually calculate the value. 
 
