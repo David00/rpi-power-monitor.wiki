@@ -90,10 +90,10 @@ Following this standard, here is how the colors pair up to the input channel num
 
 | Cat5e Pair Color  | CT # |
 |--------|-----------|
-| Orange | CT 0     |
-| Green  | CT 1     |
-| Blue   | CT 2     |
-| Brown  | CT 3     |
+| Orange | CT 1     |
+| Green  | CT 2     |
+| Blue   | CT 3     |
+| Brown  | CT 4     |
 
 If you aren't using all four inputs, it doesn't matter which color you choose. Also, it does not matter which CT lead you connect to which wire in a single cat5e pair.  The polarity can be reversed by simply changing the direction that the CT is installed around the conductor.  I highly recommend labeling your CTs according to their channel number, though. This will help you later on when we go through the phase correction.
 
