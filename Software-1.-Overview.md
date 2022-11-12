@@ -17,9 +17,9 @@ There are four modes that the software can run in. Phase, debug, and terminal mo
 * Saves data to database: No
 
 
-<ins>How to use it:</ins> Launch `power-monitor.py` using the `debug` keyword followed by a chart title. Example:
+<ins>How to use it:</ins> Launch `power_monitor.py` using the `debug` keyword followed by a chart title. Example:
 
-    python3 power-monitor.py debug "Initial Test"
+    python3 power_monitor.py debug "Initial Test"
 
 The software will take 2000 samples from each CT input and the voltage channel, and plot them on a chart. A message will be printed to your terminal window when the chart has been created with a link to the Pi's onboard web server to view the plot. Visit the address from any device on your LAN to see the chart. The sampling speed in Kilo-samples per second (KSPS) will also be printed to the screen, and written to the HTML plot.
 
@@ -33,9 +33,9 @@ The software will take 2000 samples from each CT input and the voltage channel, 
 
 * Saves data to database: No
 
-<ins>How to use it:</ins> Launch `power-monitor.py` using the `phase` keyword. Example:
+<ins>How to use it:</ins> Launch `power_monitor.py` using the `phase` keyword. Example:
 
-    $ python3 power-monitor.py phase
+    $ python3 power_monitor.py phase
 
 Read the prompts and follow the instructions. 
 
@@ -62,9 +62,9 @@ Continue? [y/yes/n/no]: y
 
 * Saves data to database: Yes
 
-<ins>How to use it:</ins> Launch `power-monitor.py` using the `terminal` keyword. Example:
+<ins>How to use it:</ins> Launch `power_monitor.py` using the `terminal` keyword. Example:
 
-    python3 power-monitor.py terminal
+    python3 power_monitor.py terminal
 
 Sample Output: (Note: Only CT1 is installed and reading data in my example below)
 
@@ -85,13 +85,13 @@ Sample Output: (Note: Only CT1 is installed and reading data in my example below
 
 ### Regular Mode
 
-<ins>What it does:</ins> runs the software as it is intended to be ran when setup is complete.
+<ins>What it does:</ins> runs the software as it is intended to be ran when setup is complete. Note that this is the default run method and you can also start/stop it via the service file with `sudo systemctl start power-monitor.service`
 
 * Saves data to database: Yes
 
-<ins>How to use it:</ins> Launch `power-monitor.py`. Example:
+<ins>How to use it:</ins> Launch `power_monitor.py`. Example:
 
-    python3 power-monitor.py
+    python3 power_monitor.py
 
 ---
 

@@ -8,7 +8,7 @@ Also, having read through the previous section on [phase correction theory](http
 
 Lastly, the procedure below outlines the process for a single current transformer. Here are some suggestions:
 
-* Your current transformers should already be labeled (CT0, CT1, ... CT5)
+* Your current transformers should already be labeled (CT1, CT2, ... CT6)
 * Calibrate a specific current transformer for a specific input channel. Don't use a single CT to calibrate every channel... at this level of precision, all CTs are unique!
 
 
@@ -49,16 +49,16 @@ Ensure that you create the loops in such a way that the electricity flows in the
 
 
         cd ~/rpi-power-monitor    
-        python3 power-monitor.py phase
+        python3 power_monitor.py phase
 
 
-6. At the prompt, enter the number associated with the CT. Either 0, 1, 2, 3, 4, or 5. 
+6. At the prompt, enter the number associated with the CT. Either 1, 2, 3, 4, 5, or 6. 
 
 7. Turn on your resistive test load, and enter `y` or `yes` to begin the automatic calibration:
 
         
         #------------------------------------------------------------------------------#
-        # IMPORTANT: Make sure that current transformer ct0 is installed over          #
+        # IMPORTANT: Make sure that current transformer ct1 is installed over          #
         #            a purely resistive load and that the load is turned on            #
         #            before continuing with the calibration!                           #
         #------------------------------------------------------------------------------#
@@ -94,12 +94,12 @@ Ensure that you create the loops in such a way that the electricity flows in the
 
         
         ct_phase_correction = {
-            'ct0' : 1.069606140,
-            'ct1' : 1.3,
-            'ct2' : 1.475,
-            'ct3' : 1.775,
-            'ct4' : 1.22811237,    # <----- This is the value that the phase configuration process suggested I use for CT4, so I am plugging it in here.
-            'ct5' : 1.220857186171267,
+            'ct1' : 1.069606140,
+            'ct2' : 1.3,
+            'ct3' : 1.475,
+            'ct4' : 1.775,
+            'ct5' : 1.22811237,    # <----- This is the value that the phase configuration process suggested I use for CT4, so I am plugging it in here.
+            'ct6' : 1.220857186171267,
         }
 
 

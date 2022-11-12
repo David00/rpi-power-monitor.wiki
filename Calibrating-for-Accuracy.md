@@ -39,7 +39,8 @@ Unlike the phase correction procedure where you had to use a purely resistive lo
 
 2. Start the power monitor in `terminal` mode:
     
-        python3 ~/rpi-power-monitor/power-monitor.py terminal
+        cd ~/rpi_power_monitor/rpi_power_monitor
+        python3 power_monitor.py terminal
 
 3. Turn on your load and start comparing the `Current` value for the CT that you're calibrating in the Terminal output against the reading on your AC clamp meter.  Monitor the reading from both sources for a few cycles to get an idea of the trend. 
 
@@ -54,15 +55,15 @@ Unlike the phase correction procedure where you had to use a purely resistive lo
 
 5. Stop the power monitor software by pressing `Ctrl c`. Edit `config.py` and add the value you calculated to the specific CT number inside the `accuracy_calibration` variable. Example:
 
-    `nano ~/rpi-power-monitor/config.py`
+    `nano ~/rpi_power_monitor/rpi_power_monitor/config.py`
 
         accuracy_calibration = {
-            'ct0' : 1.07136,
-            'ct1' : 1,
+            'ct1' : 1.07136,
             'ct2' : 1,
             'ct3' : 1,
             'ct4' : 1,
             'ct5' : 1,
+            'ct6' : 1,
             'AC'  : 1,
         }
 
@@ -70,7 +71,7 @@ Unlike the phase correction procedure where you had to use a purely resistive lo
 
 6. Save the file by pressing `Ctrl x`, then `y`.  Then, start the power monitor again in terminal mode:
 
-    `python3 ~/rpi-power-monitor/power-monitor.py terminal`
+    `python3 ~/rpi_power_monitor/rpi_power_monitor/power_monitor.py terminal`
 
 7. Compare the `Current` reading again to the value on your AC clamp meter. It should be much closer now. Watch if for several updates to get an idea of the trend. 
     * If the terminal output reads higher than the clamp meter, reduce the value for the specific CT in `config.py`.

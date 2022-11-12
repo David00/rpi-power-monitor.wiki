@@ -12,7 +12,7 @@ My custom Pi OS image is ready to flash onto your SD card and make the initial s
 
 1. Download the Raspberry Pi OS image. [(Click here)](https://github.com/David00/rpi-power-monitor/releases/download/v0.1.0/Raspberry-Pi-OS-Lite_powermon-v0.1.0.zip)
 
-    > Note: My image currently ships with a v4 kernel, which prevents the Pi from using USB boot without manual intervention. When the Linux kernel contributors have a fix for the SPI issue mentioned in the important notice above, I will update this image to use a v5 kernel, which will allow you to flash the image to a USB boot drive instead.
+    > Note: My image currently ships with a v4 kernel, which prevents the Pi from using USB boot without manual intervention. I am working on resolving this problem in issue #64. Once resolved, I will update this image to use a v5 kernel, which will allow you to flash the image to a USB boot drive instead.
 
 1. Flash your microSD card with the image. I recommend using the [Raspberry Pi Imager](https://www.raspberrypi.org/software/), but other tools such as Rufus, EtcherIO, etc, will work.
 

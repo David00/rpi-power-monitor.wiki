@@ -18,7 +18,7 @@ You'll need a multimeter and a calculator for this process.
 
 3. Open a Terminal on your Raspberry Pi and edit the file `config.py` in the `rpi-power-monitor` folder:
 
-        nano ~/rpi-power-monitor/config.py
+        nano ~/rpi_power_monitor/rpi_power_monitor/config.py
 
 4. Locate the `GRID_VOLTAGE` variable. Set it equal to the grid voltage you measured in step 1.
 
@@ -28,13 +28,13 @@ You'll need a multimeter and a calculator for this process.
 
 7. Connect the AC transformer's plug to the input jack on the PCB, then start the software in `terminal` mode:
 
-        python3 ~/rpi-power-monitor/power-monitor.py terminal
+        python3 ~/rpi_power_monitor/rpi_power_monitor/power_monitor.py terminal
 
 8. Measure your grid voltage again from the wall, and compare it to the value listed for Voltage in the output table.
 
         
         +---------+---------+-------+-------+-------+-------+--------+
-        |         |   CT0   |  CT1  |  CT2  |  CT3  |  CT4  |  CT5   |
+        |         |   CT1   |  CT2  |  CT3  |  CT4  |  CT5  |  CT6   |
         +---------+---------+-------+-------+-------+-------+--------+
         |  Watts  |  0.065  | 0.543 | 0.446 | 0.272 | 0.828 | -0.022 |
         | Current |  0.097  | 0.092 | 0.092 |  0.09 | 0.098 | 0.092  |
@@ -53,12 +53,12 @@ You'll need a multimeter and a calculator for this process.
 10. The answer that you come up with after dividing is simply a scaling factor. Edit `config.py` again, and find the `accuracy_calibration` variable. Update the value for `'AC'` with the value that you calculated in step 9. Example:
 
         accuracy_calibration = {
-            'ct0' : 1,
             'ct1' : 1,
             'ct2' : 1,
             'ct3' : 1,
             'ct4' : 1,
             'ct5' : 1,
+            'ct6' : 1,
             'AC'  : 1.02313,
         }
         

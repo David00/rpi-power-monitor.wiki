@@ -40,7 +40,7 @@ Note: The CT measuring your solar inverter output should also read positive duri
 
 #### Change #1: Specifying the CTs used for Production
 
-In power-monitor.py, find the `results` variable [here](https://github.com/David00/rpi-power-monitor/blob/3c6627685b9aa5d0e11e82182adcfd64bbb1c6bf/power-monitor.py#L292).
+In power_monitor.py, find the `results` variable [here](https://github.com/David00/rpi-power-monitor/blob/3c6627685b9aa5d0e11e82182adcfd64bbb1c6bf/power_monitor.py#L292).
 
 This variable contains settings for each CT, so we'll need to change the CT's `type`.  For example, if CT3 is measuring your solar inverter's output, change the `'type'` to `'production'`, like this:
 
@@ -75,7 +75,7 @@ If your inverter has two output legs and you have a CT on each one, make sure yo
 
 #### Change #2: Assigning the CT(s) to the solar_power and solar_current variables
 
-In power-monitor.py, find the `solar_power` variable [here](https://github.com/David00/rpi-power-monitor/blob/3c6627685b9aa5d0e11e82182adcfd64bbb1c6bf/power-monitor.py#L455).
+In power_monitor.py, find the `solar_power` variable [here](https://github.com/David00/rpi-power-monitor/blob/3c6627685b9aa5d0e11e82182adcfd64bbb1c6bf/power_monitor.py#L455).
 
 In each of the three variables in this section (`solar_power`, `solar_current`, and `solar_pf`), change the number inside the brackets so that it matches the number of the CT that is monitoring your solar inverter output.
 
@@ -103,7 +103,7 @@ solar_pf = results['ct3']['pf']
 
 #### Change #3: Correcting the polarity of the current reading for the mains
 
-In power-monitor.py, find the `if grid_0_power < 0:` section [here](https://github.com/David00/rpi-power-monitor/blob/3c6627685b9aa5d0e11e82182adcfd64bbb1c6bf/power-monitor.py#L468).
+In power_monitor.py, find the `if grid_0_power < 0:` section [here](https://github.com/David00/rpi-power-monitor/blob/3c6627685b9aa5d0e11e82182adcfd64bbb1c6bf/power_monitor.py#L468).
 
 The number in the variable - 0, in `grid_0_power` - is a direct correlation to the CT number. We just need to make sure the `grid_#_power` and `grid_#_current` variables match the numbers that are installed on your electrical mains.
 
@@ -122,7 +122,7 @@ if grid_1_power < 0:
 
 By default, the software is setup so that `home_consumption_power` is the sum of all 6 CTs.  Since you're setting up solar, we need to change this.
 
-In power-monitor.py, find the section starting with home_consumption_power [here](https://github.com/David00/rpi-power-monitor/blob/3c6627685b9aa5d0e11e82182adcfd64bbb1c6bf/power-monitor.py#L476).
+In power_monitor.py, find the section starting with home_consumption_power [here](https://github.com/David00/rpi-power-monitor/blob/3c6627685b9aa5d0e11e82182adcfd64bbb1c6bf/power_monitor.py#L476).
 
 By definition, your home's consumption is the sum of the power flowing through the mains and the solar power produced.  In my example, CT3 was on my solar inverter and CTs 0 and 1 were on my mains.  The solar power is already contained in the variable `solar_power`, so we can remove the `grid_#_power` variable that corresponds to your solar PV system CT number.  So, for my particular setup, I will remove `grid_3_power` because that is the CT number on my solar inverter, and I'll remove the other grid_3_power variables except for 0 and 1, like this:
 
@@ -142,11 +142,11 @@ Make a similar removal for the `net_current` variable in this same section:
 
 ## Finishing Up
 
-Save the power-monitor.py file, then restart the software.  If you're running the software as a service already, restart it with:
+Save the power_monitor.py file, then restart the software.  If you're running the software as a service already, restart it with:
 
     sudo systemctl restart power-monitor
 
-If you haven't setup the service yet, stop the software if it's currently running with Ctrl-c and then restart it with `python3 power-monitor.py`.
+If you haven't setup the service yet, stop the software if it's currently running with Ctrl-c and then restart it with `python3 power_monitor.py`.
 
 Check the status of the software (if running as a service) with:
 

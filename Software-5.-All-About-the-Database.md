@@ -36,7 +36,7 @@ Here is an overview of the measurements and their fields and tags, followed by a
 
 
 #### Measurement: `home_load`
-This measurement holds the calculated power and current that represent your entire home's load. This is intended to include only the CTs that are installed on your electrical panel's mains. By default, all of the CTs are included in the home load figure. You may need to specify which CTs should be included manually in the `home_consumption_power` and `home_consumption_current` variables in [`power-monitor.py`](https://github.com/David00/rpi-power-monitor/blob/master/power-monitor.py#L476).
+This measurement holds the calculated power and current that represent your entire home's load. This is intended to include only the CTs that are installed on your electrical panel's mains. By default, all of the CTs are included in the home load figure. You may need to specify which CTs should be included manually in the `home_consumption_power` and `home_consumption_current` variables in [`power_monitor.py`](https://github.com/David00/rpi-power-monitor/blob/master/power_monitor.py#L476).
 
 #### Sample Queries:
 
@@ -61,7 +61,7 @@ The `status` tag holds the current net status - either `Producing` or `Consuming
 &nbsp;&nbsp;&nbsp;&nbsp;    `SELECT integral("power")  / 3600000 FROM "net" WHERE time > now() - 1d;`
 
 #### Measurement: `solar` 
-This measurement holds the calculated current, power, and power factor for the CT measuring your solar panel. Unless explicitly enabled in `power-monitor.py`, these values will always be zero. Please see the Wiki page about [Solar Integration](https://github.com/David00/rpi-power-monitor/wiki/Solar-Integration) to set this up.
+This measurement holds the calculated current, power, and power factor for the CT measuring your solar panel. Unless explicitly enabled in `power_monitor.py`, these values will always be zero. Please see the Wiki page about [Solar Integration](https://github.com/David00/rpi-power-monitor/wiki/Solar-Integration) to set this up.
 
 #### Sample Queries:
 
