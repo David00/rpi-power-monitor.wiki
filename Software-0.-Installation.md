@@ -2,9 +2,6 @@
 
 This project is only supported on a Pi 3B+ or Pi 4B.
 
-### IMPORTANT NOTICE:
->The latest Raspberry Pi kernels have an issue with SPI transfer rates which effectively reduces the SPI bandwidth by 50%. Certain v4.x kernels and v5.x kernels are subject to this issue, and it impacts the accuracy of the power measurements. See [here](https://github.com/raspberrypi/linux/issues/3381) for the official issue. Step # 14 below will apply a known-working kernel version to address the issue.
-
 ## Custom Raspbian Lite Image Installation
 
 My custom Pi OS image is ready to flash onto your SD card and make the initial setup and installation quicker and easier. See [further down](#manual-installation-steps) for manual installation steps if you do not want to use the custom image. Otherwise, grab your microSD card and continue reading!
@@ -12,13 +9,13 @@ My custom Pi OS image is ready to flash onto your SD card and make the initial s
 
 1. Download the Raspberry Pi OS image. [(Click here)](https://github.com/David00/rpi-power-monitor/releases/download/v0.1.0/Raspberry-Pi-OS-Lite_powermon-v0.1.0.zip)
 
-    > Note: My image currently ships with a v4 kernel, which prevents the Pi from using USB boot without manual intervention. I am working on resolving this problem in issue #64. Once resolved, I will update this image to use a v5 kernel, which will allow you to flash the image to a USB boot drive instead.
+    > Note: SSH is enabled with the default SSH credentials (pi // raspberry).  Please ensure your Pi is not exposed to the internet before connecting it to a network.
 
-1. Flash your microSD card with the image. I recommend using the [Raspberry Pi Imager](https://www.raspberrypi.org/software/), but other tools such as Rufus, EtcherIO, etc, will work.
+1. Flash your microSD card or USB drive with the image. I recommend using the [Raspberry Pi Imager](https://www.raspberrypi.org/software/), but other tools such as Rufus, EtcherIO, etc, will work.
 
-1. Prepare your network connection.  The Pi will attempt to download the required Docker images on first boot, but you'll need to have the network connection ready to go.
+1. Prepare your network connection.
 
-    * Wi-Fi: remove/re-insert your microSD card into your PC. A drive should be mounted, called `Boot`. Inside the `Boot` drive, there is a file called `powermon-wpa-supplicant.txt`.  Open this file with a text editor.
+    * Wi-Fi: remove/re-insert your micro SD/USB drive into your PC. A drive should be mounted, called `Boot`. Inside the `Boot` drive, there is a file called `rpi_power_monitor-wpa-supplicant.txt`.  Open this file with a text editor.
 
         Your Wi-Fi network is hopefully using WPA2 security, so find the WPA2 section and remove all the `#` from the beginning of the lines for the network definition. For example, the section looks like this before editing:
 
@@ -48,7 +45,7 @@ My custom Pi OS image is ready to flash onto your SD card and make the initial s
 
 1. Insert the card to your Pi.  You'll need a way to find the IP address of your Pi, and if you're not sure how to do that without a monitor, connect a monitor and keyboard to your Pi now. Then, power on your Pi.
 
-1. Your Pi should boot and connect to your network.  If it fails to boot and you see a message that says `start4.elf: is not compatible`, go to [step 15](#15-gpu-firmware-update-fixes-start4elf-is-not-compatible) and apply the GPU Firmware update. After that, your Pi should startup fine, and you can continue with the setup from here.
+1. Your Pi should boot and connect to your network.
 
     Note your Pi's IP address by entering the command `ifconfig | grep -E "eth0|wlan0" -A 1`. 
 
@@ -60,19 +57,6 @@ My custom Pi OS image is ready to flash onto your SD card and make the initial s
 
     >The credentials for SSH access use the default Raspberry Pi credentials: Username: pi Password: raspberry
 
-1. Assuming your Pi connected to the internet when it booted up for the first time, the two Docker images should have been downloaded.  This can take several minutes even on a fast internet connection, so give it time. Check to see if the Docker images have been downloaded with the following commands:
-
-    ```
-    docker image list
-    docker ps -a
-    ```
-
-    If you don't see anything in the output from either command above, you'll need to download the docker images manually with the following commands. Run one at a time.
-
-    ```
-    docker run -d --user 0 --restart always --name grafana -p 3000:3000 -v /opt/grafana:/var/lib/grafana grafana/grafana:8.1.8
-    docker run -d --restart always --name influx -p 8086:8086 -v /opt/influxdb:/var/lib/influxdb influxdb:1.8.10
-    ```
 
 1. A `systemd` service file is already created for you - it just needs to be activated. This is the file that controls the automatic power monitor start on boot, and will restart the power monitor if it fails for whatever reason.  I recommend waiting to enable the systemd service file until after you've calibrated your unit and are ready for final install - that way, you avoid the all-too-common mistake of starting the software manually in calibration mode when it's already running in the background.
 
@@ -95,11 +79,9 @@ In summary, the following steps will:
 * Install Python 3 & pip
 * Install Git
 * Install Nginx (optional, but recommended for viewing raw data - more on this in the project Wiki)
-* Install Docker
-* Download the InfluxDB and Grafana docker images
+* Install InfluxDB and Grafana
 * Download the source code for this project
 * Install the Python dependencies for the source code
-* Install a specific kernel known to **not** exhibit the known SPI sampling rate issues.
 
 You should assign a static IP address to your Pi and issue the following commands over an SSH connection. There are countless guides on the internet to do this... 
 * [Static IP Address](https://pimylifeup.com/raspberry-pi-static-ip-address/) 
@@ -114,34 +96,9 @@ You should assign a static IP address to your Pi and issue the following command
 2. Install Python 3, Git, Pip, and Nginx:
 
         sudo apt-get install python3 python3-pip git nginx
-
-3. Install Docker
-
-        curl -fsSL https://get.docker.com -o get-docker.sh
-        sudo sh get-docker.sh
-
-4. Add the default Pi user to the docker group. If you are using a different username, replace Pi with your username:
-
-        sudo usermod -aG docker pi
-
-5. Setup log rotation for Docker containers so the logs don't fill the disk. Create a text file at /etc/docker/daemon.json and add the following contents.
-
-        sudo nano /etc/docker/daemon.json
-
-    File contents:
-
-        {
-        "log-driver": "json-file",
-        "log-opts": {
-            "max-size": "10m",
-            "max-file": "3"
-            }
-        }
-
-    Close your text editor with Ctrl-x, then a "Y" to save the file.
     
 
-5. Enable the SPI interface on the Pi
+3. Enable the SPI interface on the Pi
 
         sudo raspi-config
         
@@ -187,38 +144,50 @@ You should assign a static IP address to your Pi and issue the following command
 
         sudo reboot 0
 
-7. Download and run the Grafana and InfluxDB Docker images
+7. Install Grafana and InfluxDB:
         
-        docker run -d --restart always --name grafana -p 3000:3000 -v /opt/grafana:/var/lib/grafana grafana/grafana:8.1.8
-        docker run -d --restart always --name influx -p 8086:8086 -v /opt/influxdb:/var/lib/influxdb influxdb:1.8.10
+        wget -q -O - https://packages.grafana.com/gpg.key | sudo apt-key add -
+        echo "deb https://packages.grafana.com/oss/deb stable main" | sudo tee -a /etc/apt/sources.list.d/grafana.list
+        sudo apt-get update
+        sudo apt-get install -y grafana
 
-8. Run `docker ps` and confirm that the two docker containers are running. Here is what the output should look like. Your container IDs will be different, but the rest should be the same.
-
-        pi@raspberrypi:~ $ docker ps
-        CONTAINER ID        IMAGE               COMMAND                  CREATED             STATUS              PORTS                               NAMES
-        013caaf13240        influxdb            "/entrypoint.sh infl…"   19 seconds ago      Up 16 seconds       0.0.0.0:8086->8086/tcp              influx
-        8e763709b515        grafana/grafana     "/run.sh"                3 minutes ago       Up 3 minutes        3000/tcp, 0.0.0.0:3000->3000/tcp   grafana
-
-
-    >Note: If you get a permission error when executing the `docker ps` command, make sure you entered the correct username in step #4 and that you have either logged out and back in, or simply rebooted your Pi.
-
-9. Download the source code for this project
-
-        git clone --single-branch -b master https://github.com/David00/rpi-power-monitor.git
+        curl https://repos.influxdata.com/influxdb.key | gpg --dearmor | sudo tee /usr/share/keyrings/influxdb-archive-keyring.gpg >/dev/null
+        echo "deb [signed-by=/usr/share/keyrings/influxdb-archive-keyring.gpg] https://repos.influxdata.com/debian $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/influxdb.list
+        sudo apt update
+        sudo apt install influxdb
 
 
-10. Navigate into the `rpi-power-monitor` directory and install the Python library dependencies.
+9. Download the source code for this project:
 
-        cd rpi-power-monitor
-        pip3 install -r requirements.txt 
+        git clone --single-branch -b master https://github.com/David00/rpi-power-monitor.git rpi_power_monitor
 
-#### 14. Kernel Update to resolve the SPI sample rate issue mentioned above. Execute the following command in your terminal:
 
-    sudo rpi-update e1050e94821a70b2e4c72b318d6c6c968552e9a2
+10. Navigate into the `rpi_power_monitor` directory and install the Python library dependencies:
 
-Then, when the download is finished, press `y` to apply. After it applies, reboot your Pi with:
+        cd rpi_power_monitor
+        pip3 install .
 
-    sudo reboot 0
+1. Create the service file:
+
+        sudo nano /etc/systemd/system/power-monitor.service
+
+    
+    Paste the following contents, and save and close the file with `Ctrl-x`, `y`, `enter`
+
+        [Unit]
+        Description=Raspberry Pi Power Monitor
+        After=network.target
+
+        [Service]
+        Restart=always
+        RestartSec=1
+        StartLimitInterval=120
+        StartLimitBurst=5
+        User=pi
+        ExecStart=/usr/bin/python3 /home/pi/rpi_power_monitor/rpi_power_monitor/power_monitor.py
+
+        [Install]
+        WantedBy=multi-user.target
 
 
 #### 15. GPU Firmware Update (fixes `start4.elf is not compatible`)
@@ -229,4 +198,3 @@ I've zipped the files here [(RPI 4 GPU Firmware.zip)](https://github.com/David00
 Once you have the two files, copy/paste them into the root level directory of the boot partition on your microSD card.  It should ask if you want to replace the existing files, so answer yes.
 
 After that, you should be able to boot your Pi.
-
