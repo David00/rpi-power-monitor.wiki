@@ -189,6 +189,18 @@ You should assign a static IP address to your Pi and issue the following command
         [Install]
         WantedBy=multi-user.target
 
+1. Enable the service file:
+
+        sudo systemctl enable power-monitor.service
+
+1. (Optional) Start the power monitor software in the background:
+
+        sudo systemctl start power-monitor.service
+
+    >You may not want to start the power monitor in the background yet if you still have to do calibration! You can always stop the power monitor service with:
+
+        sudo systemctl stop power-monitor.service
+
 
 #### 15. GPU Firmware Update (fixes `start4.elf is not compatible`)
 After applying the kernel update, if your Pi fails to boot and displays the message `start4.elf is not compatible` on the screen, you'll have to manually upgrade the Pi GPU firmware files on your microSD card.  Reinsert your card back into your computer, and open up the boot partition on the card.  The following two files need to be replaced with newer versions: `start4.elf` and `fixup4.dat`
