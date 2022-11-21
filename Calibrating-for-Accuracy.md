@@ -80,6 +80,12 @@ Unlike the phase correction procedure where you had to use a purely resistive lo
 
 8. Repeat steps 1-7 for each current transformer you are going to use in your final deployment.
 
+
+9. Finally, re-install the module with pip so that the calibration values take effect when the software is started as a service:
+
+        cd ~/rpi_power_monitor
+        pip install .
+
 ---
 
 #### When you've completed these three calibration procedures, you're all done! Your board is now 100% ready to be used for monitoring. Good job!!
