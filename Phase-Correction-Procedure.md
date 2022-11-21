@@ -108,3 +108,9 @@ Ensure that you create the loops in such a way that the electricity flows in the
     Note: You can view the visual results of the calibration in the report that is generated. In the output I pasted above in step 8, you'll see a line that says `file written to ct4-phase-correction-result.html`. Navigate to your Pi's IP address in a web browser to pull up this report. If you zoom in to a very close part of the wave, you should see that the "Phase corrected voltage wave" trace is closer to the current wave than the "Original voltage wave" is.
 
 ![](https://raw.githubusercontent.com/David00/rpi-power-monitor/docs/Images/phase-corrected-waveform.png)
+
+
+12. When finished with the process for all CTs, you'll need to run the following to update the installed `rpi_power_monitor` module settings.
+
+        cd ~/rpi_power_monitor
+        pip install .
