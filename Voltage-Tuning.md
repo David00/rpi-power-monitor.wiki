@@ -67,3 +67,8 @@ You'll need a multimeter and a calculator for this process.
     If the software's voltage level is consistently reading higher than your multimeter, try reducing the value for `'AC'` in `config.py` slightly, and slightly increase the value if the software is reporting lower than your multimeter.  
 
     Or, you can simply repeat steps 9, 10 & 11.
+
+12. When you're satisfied with the voltage measurement, you'll need to run the following command to update the installed `rpi_power_monitor` module settings.
+
+        cd ~/rpi_power_monitor
+        pip install .
