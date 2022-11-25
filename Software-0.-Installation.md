@@ -7,7 +7,7 @@ This project is only supported on a Pi 3B+ or Pi 4B.
 My custom Pi OS image is ready to flash onto your SD card and make the initial setup and installation quicker and easier. See [further down](#manual-installation-steps) for manual installation steps if you do not want to use the custom image. Otherwise, grab your microSD card and continue reading!
 
 
-1. Download the Raspberry Pi OS image. [(Click here)](https://github.com/David00/rpi-power-monitor/raw/release-v0.2.0/Raspberry-Pi-OS-Lite_rpi_power_monitor-0.2.0%2Brelease.zip)
+1. Download the Raspberry Pi OS image. [(Click here)](https://github.com/David00/rpi-power-monitor/releases/download/v0.2.0/Raspberry-Pi-OS-Lite_rpi_power_monitor-0.2.0+release.zip)
 
     > Note: SSH is enabled with the default SSH credentials (pi // raspberry).  Please ensure your Pi is not exposed to the internet before connecting it to a network.
 
