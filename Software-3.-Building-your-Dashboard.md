@@ -1,6 +1,8 @@
 ## Dashboard Options
 
-The following is a list of available dashboards. I have provided the "Home Power" and the "Individual CT Data" dashboards. If you made your own dashboard for this project and you'd like to see it added to the list, send me an email with the JSON content and your InfluxDB/Grafana versions!
+The following is a list of available dashboards. I have provided the "Home Power" and the "Individual CT Data" dashboards. 
+
+If you have made your own dashboard or created a neat panel you'd like to show off, please share them in [this discussion thread](https://github.com/David00/rpi-power-monitor/discussions/77)!
 
 You can use any one of these (or all of them, if you'd like!)
 
