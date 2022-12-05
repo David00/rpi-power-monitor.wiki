@@ -26,6 +26,11 @@ You'll need a multimeter and a calculator for this process.
 
 6. Save and close the file with `Ctrl X`, then `y`.
 
+7. Update the `rpi_power_monitor` module with the changes you just applied:
+
+        cd ~/rpi_power_monitor
+        pip install .
+
 7. Connect the AC transformer's plug to the input jack on the PCB, then start the software in `terminal` mode:
 
         python3 ~/rpi_power_monitor/rpi_power_monitor/power_monitor.py terminal
@@ -62,7 +67,7 @@ You'll need a multimeter and a calculator for this process.
             'AC'  : 1.02313,
         }
         
-11. Save and close `config.py`. Restart the program in terminal mode, just like you did in step 7. Compare the voltage output again to your multimeter. It should be fairly close, and small fluctuations are normal. 
+11. Save and close `config.py`. Repeat step 7 to update the module's configuration, and then restart the program in terminal mode, just like you did in step 8. Compare the voltage output again to your multimeter. It should be fairly close, and small fluctuations are normal. 
 
     If the software's voltage level is consistently reading higher than your multimeter, try reducing the value for `'AC'` in `config.py` slightly, and slightly increase the value if the software is reporting lower than your multimeter.  
 
