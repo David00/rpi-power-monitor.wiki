@@ -69,9 +69,11 @@ Unlike the phase correction procedure where you had to use a purely resistive lo
 
     > Note: Make sure you don't delete the comma at the end of each value! Also, make sure you are not changing the values for `ct_phase_correction`!
 
-6. Save the file by pressing `Ctrl x`, then `y`.  Then, start the power monitor again in terminal mode:
+6. Save the file by pressing `Ctrl x`, then `y`.  Then, update the module's configuration by re-installing with pip, and then start the power monitor again in terminal mode:
 
-    `python3 ~/rpi_power_monitor/rpi_power_monitor/power_monitor.py terminal`
+        cd ~/rpi_power_monitor
+        pip install .
+        python3 ~/rpi_power_monitor/rpi_power_monitor/power_monitor.py terminal
 
 7. Compare the `Current` reading again to the value on your AC clamp meter. It should be much closer now. Watch if for several updates to get an idea of the trend. 
     * If the terminal output reads higher than the clamp meter, reduce the value for the specific CT in `config.py`.
