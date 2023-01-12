@@ -48,8 +48,8 @@ Ensure that you create the loops in such a way that the electricity flows in the
 5. In your Pi's terminal window, from the project directory, start the software in phase mode:
 
 
-        cd ~/rpi-power-monitor    
-        python3 power_monitor.py phase
+        cd ~/rpi_power_monitor    
+        python3 rpi_power_monitor/power_monitor.py phase
 
 
 6. At the prompt, enter the number associated with the CT. Either 1, 2, 3, 4, 5, or 6. 
