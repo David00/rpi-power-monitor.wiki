@@ -18,7 +18,7 @@
 
 ### Overview
 
-This project relies on a time-series database called InfluxDB.  Time-series databases are ideal for storing values that rely heavily on time and InfluxDB has some advantages for this purpose over your standard MySQL/PostgreSQL database implementations. We use the Docker image for InfluxDB in this project. If you're new to InfluxDB, please consult the official documentation. This page is only intended to provide specific details about my implementation of the project and how it uses InfluxDB.
+This project relies on a time-series database called InfluxDB.  Time-series databases are ideal for storing values that rely heavily on time and InfluxDB has some advantages for this purpose over your standard MySQL/PostgreSQL database implementations. As of the v0.2.0 release, InfluxDB is installed directly into the Linux OS. (Previously, it used a docker container). If you're new to InfluxDB, please consult the official documentation, linked below. This page is only intended to provide specific details about my implementation of the project and how it uses InfluxDB.
 
 #### InfluxDB Documentation: https://docs.influxdata.com/influxdb/v1.8/
 
@@ -110,21 +110,26 @@ This measurement holds the calculated current, power, and power factor for all C
 
 ### Database Location
 
-The database is stored on disk in the /opt/influxdb/ directory, as specified in the `docker run` command (step 10) in the [Initial Installation](https://github.com/David00/rpi-power-monitor/wiki/Software-0.-Installation) instructions.
+As of v0.2.0, the database is stored on disk in the /var/lib/influxdb/ directory. 
+Before v0.2.0 (the docker implementation), a mapped folder at /opt/influxdb/ was used to link to the data inside the container.
 
 ---
 
 ### Accessing Database Shell
 
+#### Version 0.2.0 and above: 
+
+Access the Influx shell with the following command: 
+
+    influx -database power_monitor -precision rfc3339
+
+#### Version 0.1.x:
 Since InfluxDB is running inside of a Docker container, you'll need to use a Docker command to get access to the InfluxDB shell.  Run the following command from your Raspberry Pi's terminal to get access to the InfluxDB shell for manual data management.
 
 >Note: The InfluxDB container needs to be running!
 
-    docker exec -it influx influx
+    docker exec -it influx influx -database power_monitor -precision rfc3339
 
-Once you're in the database, select the `power_monitor` for use with the command:
-
-    use power_monitor;
 
 You can now execute any of the example queries listed above.
 
