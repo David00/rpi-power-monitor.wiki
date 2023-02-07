@@ -146,16 +146,18 @@ You should assign a static IP address to your Pi and issue the following command
 
 7. Install Grafana and InfluxDB:
         
-        wget -q -O - https://packages.grafana.com/gpg.key | sudo apt-key add -
-        echo "deb https://packages.grafana.com/oss/deb stable main" | sudo tee -a /etc/apt/sources.list.d/grafana.list
-        sudo apt-get update
-        sudo apt-get install -y grafana
+        sudo wget -q -O /usr/share/keyrings/grafana.key https://apt.grafana.com/gpg.key
+        sudo rm -f /etc/apt/sources.list.d/grafana.list
+        echo "deb [signed-by=/usr/share/keyrings/grafana.key] https://apt.grafana.com stable main" | sudo tee -a /etc/apt/sources.list.d/grafana.list
+        sudo apt update
+        sudo apt install -y grafana
 
-        curl https://repos.influxdata.com/influxdb.key | gpg --dearmor | sudo tee /usr/share/keyrings/influxdb-archive-keyring.gpg >/dev/null
-        echo "deb [signed-by=/usr/share/keyrings/influxdb-archive-keyring.gpg] https://repos.influxdata.com/debian $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/influxdb.list
+        wget -q https://repos.influxdata.com/influxdata-archive_compat.key
+        cat influxdata-archive_compat.key | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/influxdata-archive_compat.gpg > /dev/null
+        echo 'deb [signed-by=/etc/apt/trusted.gpg.d/influxdata-archive_compat.gpg] https://repos.influxdata.com/debian stable main' | sudo tee /etc/apt/sources.list.d/influxdata.list
+        sudo rm -f /etc/apt/sources.list.d/influxdb.list
         sudo apt update
         sudo apt install influxdb
-
 
 9. Download the source code for this project:
 
