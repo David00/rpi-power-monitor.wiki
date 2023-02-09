@@ -29,8 +29,6 @@ Ideally, you should do this when you are completely finished with the setup and 
 	```
 	[Unit]
 	Description=Raspberry Pi Power Monitor
-	After=docker.service
-	Requires=docker.service
 
 	[Service]
 	Restart=always
