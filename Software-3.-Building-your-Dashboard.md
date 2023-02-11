@@ -6,9 +6,9 @@ If you have made your own dashboard or created a neat panel you'd like to show o
 
 You can use any one of these (or all of them, if you'd like!)
 
-* Home Power Dashboard: Ideal for an overview of home power usage and supports solar panel integration. ([Screenshot](https://raw.githubusercontent.com/David00/rpi-power-monitor/docs/Images/Energy%20Dashboard.png)) ([JSON Model](https://raw.githubusercontent.com/David00/rpi-power-monitor/docs/Dashboards/Home%20Power%20Dashboard.json))
+* Home Power Dashboard: Ideal for an overview of home power usage and supports solar panel integration. ([Screenshot](https://github.com/David00/rpi-power-monitor/blob/docs/_includes/resources/Images/Energy%20Dashboard.png?raw=true)) ([JSON Model](https://raw.githubusercontent.com/David00/rpi-power-monitor/docs/_includes/resources/Dashboards/Home%20Power%20Dashboard.json))
 
-* Individual CT Data: This displays the power and power-factor for individual CTs. Ideal if you are measuring individual circuits. ([Screenshot](https://raw.githubusercontent.com/David00/rpi-power-monitor/docs/Images/Individual%20CT%20Data%20Dashboard.png)) ([JSON Model](https://raw.githubusercontent.com/David00/rpi-power-monitor/docs/Dashboards/Individual%20CT%20Data_v2.txt))
+* Individual CT Data: This displays the power and power-factor for individual CTs. Ideal if you are measuring individual circuits. ([Screenshot](https://github.com/David00/rpi-power-monitor/blob/docs/_includes/resources/Images/Individual%20CT%20Data%20Dashboard.png?raw=true)) ([JSON Model](https://raw.githubusercontent.com/David00/rpi-power-monitor/docs/_includes/resources/Dashboards/Individual%20CT%20Data_v2.txt))
 
 To use these dashboards, there are some prerequisites covered below. If you've installed the custom OS image, these prerequisites are already completed for you (and the dashboards are already imported, too!). Once you've completed the prerequisites are complete, you can import any of the dashboards above.
 
