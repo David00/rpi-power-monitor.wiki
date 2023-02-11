@@ -19,10 +19,10 @@ In addition to the power monitor, sensors, and Raspberry Pi, you'll also need to
 If you're looking to source the PCB and electrical components on your own, continue reading see below.
 
 To make things as easy as possible, I've included a bill-of-materials for LCSC.com. Unfortunately, they don't offer the MCP3008, so you'll have to source that separately.  Here is the BOM for LCSC, which you can import directly in their website:
-[BOM_Latest.xlsx](https://github.com/David00/rpi-power-monitor/raw/docs/Fabrication/BOM_Latest.xlsx)
+[BOM_Latest.xlsx](https://github.com/David00/rpi-power-monitor/raw/docs/_includes/resources/Fabrication/BOM_Latest.xlsx)
 
 
-Here's the PCB [gerber fabrication file](https://github.com/David00/rpi-power-monitor/raw/docs/Fabrication/Gerber_Latest.zip), which you can submit alongside an order with your favorite PCB manufacturer.
+Here's the PCB [gerber fabrication file](https://github.com/David00/rpi-power-monitor/raw/docs/_includes/resources/Fabrication/Gerber_Latest.zip), which you can submit alongside an order with your favorite PCB manufacturer.
 
 The remaining components are listed below, which you should be able to source easily online:
 
