@@ -1,3 +1,5 @@
+> ### This documentation is only for the assembly of the DIY PCB. If you have the factory assembled PCB, you can move on to [the software installation page in the new docs](https://david00.github.io/rpi-power-monitor/docs/general/install-the-software.html).
+
 ## Before You Begin...
 
 I put together the following chart for you to fill out as you plan and assemble your power monitor. This will help prevent making any errors with resistor values and CT mappings.  Note that the PCB markings have labels for CT0 - CT5, but the table below uses CT1 - CT6. This is because I have updated the software to name the channels 1 - 6 instead of 0 - 5. So, try to ignore the markings on the PCB, and go with the table below. (This will be fixed in a future PCB revision)

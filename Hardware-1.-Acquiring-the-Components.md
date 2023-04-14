@@ -1,3 +1,5 @@
+> ### This documentation is for software version 0.2.0 and earlier. [Click here to see this page in the latest docs](https://david00.github.io/rpi-power-monitor/docs/general/acquire-the-hardware.html).
+
 ## 1. Kit Offering
 
 Please see my website for kits that contain everything needed (except for the Raspberry Pi) to get started. The sensors in my shop are manufactured specifically for this project.  There is both a self-assembled kit and a factory-assembled kit.

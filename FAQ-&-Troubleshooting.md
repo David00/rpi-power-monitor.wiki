@@ -1,4 +1,5 @@
-(This page will continue to receive updates as I identify common issues and questions that come up)
+> ### This documentation is for software version 0.2.0 and earlier. [Click here to see this page in the latest docs](https://david00.github.io/rpi-power-monitor/FAQ.html).
+
 
 ## FAQ
 

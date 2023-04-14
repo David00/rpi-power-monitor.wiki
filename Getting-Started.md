@@ -1,3 +1,5 @@
+> ### This documentation is for software version 0.2.0 and earlier. [Click here to see this page in the latest docs](https://david00.github.io/rpi-power-monitor/docs/general/create-your-plan.html).
+
 Great, you've decided to get started!  
 
 If you're not planning on installing the power monitor in your main panel, this section isn't as important, but you should still review it so you don't miss any details.  If you intend to monitor your whole home energy situation, you will need to account for all sources of consumption and all sources of production.  Measuring each individual circuit in your panel would be overkill - we can capture all the consumption by simply measuring the main input feed from wherever your power comes from, as long as it's alternating current. Let's outline your specific requirements for energy monitoring by first reviewing mine (for comparison).  

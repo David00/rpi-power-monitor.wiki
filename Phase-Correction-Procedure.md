@@ -1,3 +1,5 @@
+> ### This documentation is for software version 0.2.0 and earlier. This process is not required in v0.3.0 and later. [v0.3.0 Instructions](https://david00.github.io/rpi-power-monitor/docs/general/install-the-software.html)
+
 ## Overview
 
 Hopefully you've acquired the last 4 components in the [list of component needs](https://github.com/David00/rpi-power-monitor/wiki/Hardware-1.-Acquiring-the-Components)... An A/C clamp meter, a high power **resistive** load, and a light duty extension cord that you're willing to "destroy".

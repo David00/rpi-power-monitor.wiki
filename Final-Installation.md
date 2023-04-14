@@ -1,3 +1,5 @@
+> ### This documentation is for software version 0.2.0 and earlier. [Click here to see this page in the latest docs](https://david00.github.io/rpi-power-monitor/docs/general/hardware-installation.html#panel-installation).
+
 ***
 #### DISCLAIMER:
 This page briefly describes the installation in your main electrical panel which is inherently dangerous! If you are not adequately equipped to perform this work yourself, STOP HERE and consult a licensed electrician.  By proceeding, you agree that any actions are carried out at your own risk and I cannot be held liable for personal injury or property damage.

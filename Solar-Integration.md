@@ -1,3 +1,5 @@
+> ### This documentation is for software version 0.2.0 and earlier. [Click here to see this page in the latest docs](https://david00.github.io/rpi-power-monitor/docs/v0.3.0/configuration.html#configuring-your-power-monitor).
+
 ## Solar / Net Monitoring Integration
 
 Have a source of power generation?  Follow these steps to get this project setup for net monitoring.

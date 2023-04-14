@@ -40,13 +40,9 @@ This project (indirectly) interfaces with high voltage electrical systems and di
 
 ## Quick Start / Setup Guide
 
-## Notice: As of February 2023, a major update is under way!  If you are setting up this project for the first time, you should go with v0.3.0 as it is simpler to setup, provides additional features, and will be much easier to update/upgrade in the future.
+## Current documentation has been moved to Github Pages for a better experience!
+## https://david00.github.io/rpi-power-monitor/docs/general/create-your-plan.html
 
-See the new setup documentation here for details:
-
-https://david00.github.io/rpi-power-monitor/docs/general/create-your-plan.html
-
----
 
 If you are looking for documentation for v0.2.0 instead, this Wiki is it. You can reference the steps in the following order to setup v0.2.0 of this project. (The sidebar on this page is for reference only and is in no particular order).
 

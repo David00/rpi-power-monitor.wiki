@@ -1,3 +1,5 @@
+> ### This documentation is for software version 0.2.0 and earlier. [Click here to see this page in the latest docs](https://david00.github.io/rpi-power-monitor/docs/general/install-the-software.html).
+
 ## Installation
 
 This project is only supported on a Pi 3B+ or Pi 4B.

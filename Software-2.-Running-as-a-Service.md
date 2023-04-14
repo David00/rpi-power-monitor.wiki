@@ -1,3 +1,6 @@
+> ### This documentation is for software version 0.2.0 and earlier. [Click here to see this page in the latest docs](https://david00.github.io/rpi-power-monitor/docs/v0.3.0/advanced-usage.html#running-as-a-service).
+
+
 This page shows how to setup the software as a service so that it will start automatically on boot, and restart itself in case any errors come up.
 
 Ideally, you should do this when you are completely finished with the setup and installation of your power monitor.
